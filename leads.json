@@ -65064,7 +65064,127 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "434d8470-7049-457c-a400-5a2fb36a1a01"
       }
+    },
+    {
+      "id": "muse-mx2a5v9v-5qys4t",
+      "name": "George Negron",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-29",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-11-29 via Michael Angel Page inbox (ManyChat lead, batch 19).",
+      "lastModified": "2026-11-29",
+      "dateAdded": "2026-11-29",
+      "addedAt": "2026-11-29T20:17:09.523Z",
+      "muse": {
+        "createdAt": "2026-11-29T20:17:09.523Z",
+        "idempotencyKey": "ed6a34c3-4cac-460a-8a2d-dd05ae49fc28",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "8431aa30-2f7d-4a3b-ba22-b9569535ebd8"
+      }
+    },
+    {
+      "id": "muse-mx2a5v9w-qrioey",
+      "name": "Kiwhare Mihaka",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-29",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-11-29 via Michael Angel Page inbox (ManyChat lead, batch 19).",
+      "lastModified": "2026-11-29",
+      "dateAdded": "2026-11-29",
+      "addedAt": "2026-11-29T20:17:09.524Z",
+      "muse": {
+        "createdAt": "2026-11-29T20:17:09.524Z",
+        "idempotencyKey": "fe4cce96-95c9-4987-9791-93ae6261e805",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "8431aa30-2f7d-4a3b-ba22-b9569535ebd8"
+      }
+    },
+    {
+      "id": "muse-mx2a5v9w-znu9cv",
+      "name": "Xana Issufo",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-29",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-11-29 via Michael Angel Page inbox (ManyChat lead, batch 19).",
+      "lastModified": "2026-11-29",
+      "dateAdded": "2026-11-29",
+      "addedAt": "2026-11-29T20:17:09.524Z",
+      "muse": {
+        "createdAt": "2026-11-29T20:17:09.524Z",
+        "idempotencyKey": "7af7c82a-5c60-4e36-a8e6-84e1a54577c6",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "8431aa30-2f7d-4a3b-ba22-b9569535ebd8"
+      }
+    },
+    {
+      "id": "muse-mx2a5v9w-973cki",
+      "name": "Asif Baloch",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-29",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-11-29 via Michael Angel Page inbox (ManyChat lead, batch 19).",
+      "lastModified": "2026-11-29",
+      "dateAdded": "2026-11-29",
+      "addedAt": "2026-11-29T20:17:09.524Z",
+      "muse": {
+        "createdAt": "2026-11-29T20:17:09.524Z",
+        "idempotencyKey": "a1dc0a57-67a1-4552-9756-c6c2c6eacae5",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "8431aa30-2f7d-4a3b-ba22-b9569535ebd8"
+      }
+    },
+    {
+      "id": "muse-mx2a5v9x-j0bpqs",
+      "name": "Manie Ricohermoso Solangon",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-29",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-11-29 via Michael Angel Page inbox (ManyChat lead, batch 19).",
+      "lastModified": "2026-11-29",
+      "dateAdded": "2026-11-29",
+      "addedAt": "2026-11-29T20:17:09.525Z",
+      "muse": {
+        "createdAt": "2026-11-29T20:17:09.525Z",
+        "idempotencyKey": "68788e8f-4d2e-4a49-8821-68e9cafed35e",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "8431aa30-2f7d-4a3b-ba22-b9569535ebd8"
+      }
     }
   ],
-  "lastUpdated": "2026-11-29T20:17:01.707Z"
+  "lastUpdated": "2026-11-29T20:17:09.525Z"
 }
