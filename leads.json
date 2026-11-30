@@ -66621,7 +66621,103 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "1b8d3819-3b32-4c26-82d7-68e497e8aa78"
       }
+    },
+    {
+      "id": "muse-mx3rg6eu-g4cto0",
+      "name": "Russell Bregonis",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-30",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-11-30 via Michael Angel Page inbox (ManyChat lead, batch 20).",
+      "lastModified": "2026-11-30",
+      "dateAdded": "2026-11-30",
+      "addedAt": "2026-11-30T21:08:50.166Z",
+      "muse": {
+        "createdAt": "2026-11-30T21:08:50.166Z",
+        "idempotencyKey": "351bf448-5ec4-4eb3-964a-906534b9555f",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "87aad345-3f42-4d81-af55-e4c43b908c55"
+      }
+    },
+    {
+      "id": "muse-mx3rg6ev-i9ia19",
+      "name": "Edward Morris",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-30",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-11-30 via Michael Angel Page inbox (ManyChat lead, batch 20).",
+      "lastModified": "2026-11-30",
+      "dateAdded": "2026-11-30",
+      "addedAt": "2026-11-30T21:08:50.167Z",
+      "muse": {
+        "createdAt": "2026-11-30T21:08:50.167Z",
+        "idempotencyKey": "9d472cbe-464e-4d32-bf6a-340816d3a118",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "87aad345-3f42-4d81-af55-e4c43b908c55"
+      }
+    },
+    {
+      "id": "muse-mx3rg6ev-suf54x",
+      "name": "Sahel Alshawabkeh",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-30",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-11-30 via Michael Angel Page inbox (ManyChat lead, batch 20).",
+      "lastModified": "2026-11-30",
+      "dateAdded": "2026-11-30",
+      "addedAt": "2026-11-30T21:08:50.167Z",
+      "muse": {
+        "createdAt": "2026-11-30T21:08:50.167Z",
+        "idempotencyKey": "851a8477-407e-42b2-aed6-67faabc46c30",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "87aad345-3f42-4d81-af55-e4c43b908c55"
+      }
+    },
+    {
+      "id": "muse-mx3rg6ew-ksm5im",
+      "name": "Ricardo Loureiro",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-30",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-11-30 via Michael Angel Page inbox (ManyChat lead, batch 20).",
+      "lastModified": "2026-11-30",
+      "dateAdded": "2026-11-30",
+      "addedAt": "2026-11-30T21:08:50.168Z",
+      "muse": {
+        "createdAt": "2026-11-30T21:08:50.168Z",
+        "idempotencyKey": "243e9577-1f27-40f6-ad6a-21c1837f39bc",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "87aad345-3f42-4d81-af55-e4c43b908c55"
+      }
     }
   ],
-  "lastUpdated": "2026-11-30T20:58:23.110Z"
+  "lastUpdated": "2026-11-30T21:08:50.168Z"
 }
