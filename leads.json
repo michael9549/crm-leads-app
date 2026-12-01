@@ -68034,7 +68034,31 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "3fa6949b-45b3-4083-85b8-9bd2f07ef1dc"
       }
+    },
+    {
+      "id": "muse-mx56gtlj-t26wx0",
+      "name": "Wayne Marshallsea",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-01 via Michael Angel Page inbox (ManyChat lead, batch 21).",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T20:57:00.631Z",
+      "muse": {
+        "createdAt": "2026-12-01T20:57:00.631Z",
+        "idempotencyKey": "b8d29707-2051-4382-b047-b57c5876d15a",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "4ee4c67d-80eb-4986-b60d-33992dcf9bdd"
+      }
     }
   ],
-  "lastUpdated": "2026-12-01T20:54:22.997Z"
+  "lastUpdated": "2026-12-01T20:57:00.632Z"
 }
