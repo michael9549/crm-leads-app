@@ -66789,7 +66789,30 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "39e73ad9-c9fa-4fbc-a43b-72ea88c7d98d"
       }
+    },
+    {
+      "id": "muse-mx3yhr0d-wb3md3",
+      "name": "Stephen Callaghan",
+      "email": "bigtimes112333@gmail.com",
+      "phone": "",
+      "social": "",
+      "source": "JIFU",
+      "status": "Customer",
+      "videoSent": true,
+      "temperature": "Warm",
+      "lastAction": "Signed up",
+      "lastContact": "2026-11-30",
+      "nextFollowUp": null,
+      "notes": "New JIFU Preferred Customer (auto-detected from JIFU email).",
+      "lastModified": "2026-11-30",
+      "dateAdded": "2026-11-30",
+      "addedAt": "2026-12-01T00:26:00.801Z",
+      "muse": {
+        "createdAt": "2026-12-01T00:26:00.801Z",
+        "idempotencyKey": "996feae0-80b8-445c-a538-1536c5b38ca0",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-11-30T21:18:00.726Z"
+  "lastUpdated": "2026-12-01T00:26:01.345Z"
 }
