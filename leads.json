@@ -67938,7 +67938,103 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "a366af6d-c93d-470e-827d-169bedb0822b"
       }
+    },
+    {
+      "id": "muse-mx56dfyq-hxyyhq",
+      "name": "Yaseen Muhammad",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-01 via Michael Angel Page inbox (ManyChat lead, batch 21).",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T20:54:22.966Z",
+      "muse": {
+        "createdAt": "2026-12-01T20:54:22.966Z",
+        "idempotencyKey": "6be5c6f1-7eea-4c59-8638-33df2872658d",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "3fa6949b-45b3-4083-85b8-9bd2f07ef1dc"
+      }
+    },
+    {
+      "id": "muse-mx56dfyr-wspq61",
+      "name": "Tony NeverQuit Gardin",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-01 via Michael Angel Page inbox (ManyChat lead, batch 21).",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T20:54:22.995Z",
+      "muse": {
+        "createdAt": "2026-12-01T20:54:22.995Z",
+        "idempotencyKey": "e32796f2-0eb7-46e3-9be2-2189cbc5254a",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "3fa6949b-45b3-4083-85b8-9bd2f07ef1dc"
+      }
+    },
+    {
+      "id": "muse-mx56dfys-mi71vm",
+      "name": "Erika Dobbins",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-01 via Michael Angel Page inbox (ManyChat lead, batch 21).",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T20:54:22.996Z",
+      "muse": {
+        "createdAt": "2026-12-01T20:54:22.996Z",
+        "idempotencyKey": "94baaa25-9f9e-40a5-9abc-4904b9e2c8f5",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "3fa6949b-45b3-4083-85b8-9bd2f07ef1dc"
+      }
+    },
+    {
+      "id": "muse-mx56dfys-unzbfx",
+      "name": "Gregg Voorhies",
+      "email": "voor.dev@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-01 via Michael Angel Page inbox (ManyChat lead, batch 21).",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T20:54:22.996Z",
+      "muse": {
+        "createdAt": "2026-12-01T20:54:22.996Z",
+        "idempotencyKey": "35f9613d-9a3e-46c8-9682-d13c568cb758",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "3fa6949b-45b3-4083-85b8-9bd2f07ef1dc"
+      }
     }
   ],
-  "lastUpdated": "2026-12-01T20:38:45.824Z"
+  "lastUpdated": "2026-12-01T20:54:22.997Z"
 }
