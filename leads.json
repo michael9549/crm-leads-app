@@ -66835,7 +66835,30 @@
         "idempotencyKey": "df3fa37e-7d09-43fb-bd7d-de3a2c35a88d",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-mx47difo-n1l7qy",
+      "name": "Suresh Subrahmanyan",
+      "email": "suresh2584@gmail.com",
+      "phone": "",
+      "social": "",
+      "source": "JIFU",
+      "status": "Customer",
+      "videoSent": true,
+      "temperature": "Warm",
+      "lastAction": "Signed up",
+      "lastContact": "2026-11-30",
+      "nextFollowUp": null,
+      "notes": "New JIFU Preferred Customer (auto-detected from JIFU email).",
+      "lastModified": "2026-11-30",
+      "dateAdded": "2026-11-30",
+      "addedAt": "2026-12-01T04:34:39.636Z",
+      "muse": {
+        "createdAt": "2026-12-01T04:34:39.636Z",
+        "idempotencyKey": "74c75ce1-467b-4036-a418-7ab25ff7c10a",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-01T03:49:42.809Z"
+  "lastUpdated": "2026-12-01T04:34:40.118Z"
 }
