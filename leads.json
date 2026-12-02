@@ -68067,7 +68067,31 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "4ee4c67d-80eb-4986-b60d-33992dcf9bdd"
       }
+    },
+    {
+      "id": "muse-mx5m7vlp-gbn60i",
+      "name": "Aziz Sulley",
+      "email": "Azizsulley@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-01 via Michael Angel Page inbox (ManyChat lead, batch 21).",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-02T04:17:57.153Z",
+      "muse": {
+        "createdAt": "2026-12-02T04:17:57.153Z",
+        "idempotencyKey": "54a3dd84-56eb-4c18-a4cd-d0d67c50779a",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "403f57af-9f7d-4729-ae9c-fa97560c5972"
+      }
     }
   ],
-  "lastUpdated": "2026-12-01T22:18:59.394Z"
+  "lastUpdated": "2026-12-02T04:17:57.182Z"
 }
