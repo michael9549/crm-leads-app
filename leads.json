@@ -70971,7 +70971,127 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "80a24531-71ee-4685-b68c-56266e11ad05"
       }
+    },
+    {
+      "id": "muse-mx9f2jdq-v9xqkv",
+      "name": "Shawn Dixon",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-04 via Michael Angel Page inbox (ManyChat lead, batch 24).",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T20:08:55.453Z",
+      "muse": {
+        "createdAt": "2026-12-04T20:08:55.453Z",
+        "idempotencyKey": "ae4dd5f1-1ed4-479f-a297-0f3a67697948",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "9c573cf3-1cd6-4d31-85fb-6e7272d62fc1"
+      }
+    },
+    {
+      "id": "muse-mx9f2jdq-d2qi5c",
+      "name": "Hyv Torrisheba",
+      "email": "haven.110@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-04 via Michael Angel Page inbox (ManyChat lead, batch 24).",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T20:08:55.454Z",
+      "muse": {
+        "createdAt": "2026-12-04T20:08:55.454Z",
+        "idempotencyKey": "ab395377-2066-499a-bfe8-577474356efe",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "9c573cf3-1cd6-4d31-85fb-6e7272d62fc1"
+      }
+    },
+    {
+      "id": "muse-mx9f2jdr-3gj5ya",
+      "name": "Adenrele Mofolasayo",
+      "email": "mofolasayo@yahoo.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-04 via Michael Angel Page inbox (ManyChat lead, batch 24).",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T20:08:55.455Z",
+      "muse": {
+        "createdAt": "2026-12-04T20:08:55.455Z",
+        "idempotencyKey": "7db6f121-f05a-49d6-8054-f0ed6142e140",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "9c573cf3-1cd6-4d31-85fb-6e7272d62fc1"
+      }
+    },
+    {
+      "id": "muse-mx9f2jds-atnao5",
+      "name": "Waipu Builders",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-04 via Michael Angel Page inbox (ManyChat lead, batch 24).",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T20:08:55.456Z",
+      "muse": {
+        "createdAt": "2026-12-04T20:08:55.456Z",
+        "idempotencyKey": "32d698e3-cfd0-45e5-943a-40c6c64aff00",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "9c573cf3-1cd6-4d31-85fb-6e7272d62fc1"
+      }
+    },
+    {
+      "id": "muse-mx9f2jds-os5f5z",
+      "name": "Matthew A Dixon-Cumberbatch",
+      "email": "mcumberbatch83@msn.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-04 via Michael Angel Page inbox (ManyChat lead, batch 24).",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T20:08:55.456Z",
+      "muse": {
+        "createdAt": "2026-12-04T20:08:55.456Z",
+        "idempotencyKey": "01f5b6ec-1756-4b08-89d5-a68104700459",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "9c573cf3-1cd6-4d31-85fb-6e7272d62fc1"
+      }
     }
   ],
-  "lastUpdated": "2026-12-04T19:55:21.081Z"
+  "lastUpdated": "2026-12-04T20:08:55.457Z"
 }
