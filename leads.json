@@ -70635,7 +70635,103 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "b793250f-63d7-46df-867e-5a5fb3c3ff3b"
       }
+    },
+    {
+      "id": "muse-mx9dtsef-93puxw",
+      "name": "Jimmy Anderson",
+      "email": "privateflightdistrict@hotmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-04 via Michael Angel Page inbox (ManyChat lead, batch 24).",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T19:34:07.623Z",
+      "muse": {
+        "createdAt": "2026-12-04T19:34:07.623Z",
+        "idempotencyKey": "c97a9a1a-9c9e-4cd1-93e2-5190103b5b34",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "42f63a48-a706-4bf3-a115-6071c2318f3e"
+      }
+    },
+    {
+      "id": "muse-mx9dtseh-5kj357",
+      "name": "Kevin Thompson",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-04 via Michael Angel Page inbox (ManyChat lead, batch 24).",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T19:34:07.624Z",
+      "muse": {
+        "createdAt": "2026-12-04T19:34:07.624Z",
+        "idempotencyKey": "ab374394-2fe9-4429-97b9-9cbaee8cb554",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "42f63a48-a706-4bf3-a115-6071c2318f3e"
+      }
+    },
+    {
+      "id": "muse-mx9dtseh-omxap5",
+      "name": "John Underwood",
+      "email": "johnlunderwood@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-04 via Michael Angel Page inbox (ManyChat lead, batch 24).",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T19:34:07.625Z",
+      "muse": {
+        "createdAt": "2026-12-04T19:34:07.625Z",
+        "idempotencyKey": "c04a9112-8e07-429f-9861-b1103a962d0b",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "42f63a48-a706-4bf3-a115-6071c2318f3e"
+      }
+    },
+    {
+      "id": "muse-mx9dtsei-74w8ga",
+      "name": "William Hosie",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-04 via Michael Angel Page inbox (ManyChat lead, batch 24).",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T19:34:07.626Z",
+      "muse": {
+        "createdAt": "2026-12-04T19:34:07.626Z",
+        "idempotencyKey": "2da1680f-5fc4-4bf5-bf0a-a8d450295099",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "42f63a48-a706-4bf3-a115-6071c2318f3e"
+      }
     }
   ],
-  "lastUpdated": "2026-12-04T19:21:00.712Z"
+  "lastUpdated": "2026-12-04T19:34:07.626Z"
 }
