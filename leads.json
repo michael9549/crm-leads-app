@@ -70731,7 +70731,127 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "42f63a48-a706-4bf3-a115-6071c2318f3e"
       }
+    },
+    {
+      "id": "muse-mx9e6ui9-ojk15q",
+      "name": "Cynthia Lobbins",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-04 via Michael Angel Page inbox (ManyChat lead, batch 24).",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T19:44:16.881Z",
+      "muse": {
+        "createdAt": "2026-12-04T19:44:16.881Z",
+        "idempotencyKey": "40dbe54a-bbf9-49f1-a3b2-1e4c7279b1b0",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "13986333-1a2c-4997-8c6d-cb62cf6f8ecc"
+      }
+    },
+    {
+      "id": "muse-mx9e6uia-u3vxbf",
+      "name": "Carl Smeath",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-04 via Michael Angel Page inbox (ManyChat lead, batch 24).",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T19:44:16.882Z",
+      "muse": {
+        "createdAt": "2026-12-04T19:44:16.882Z",
+        "idempotencyKey": "81de9458-e09d-43d2-89de-b44226e05b70",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "13986333-1a2c-4997-8c6d-cb62cf6f8ecc"
+      }
+    },
+    {
+      "id": "muse-mx9e6uib-16q4z7",
+      "name": "Paul Mule",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-04 via Michael Angel Page inbox (ManyChat lead, batch 24).",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T19:44:16.883Z",
+      "muse": {
+        "createdAt": "2026-12-04T19:44:16.883Z",
+        "idempotencyKey": "084570c2-4a7c-4903-8fcb-f29c2ef03a96",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "13986333-1a2c-4997-8c6d-cb62cf6f8ecc"
+      }
+    },
+    {
+      "id": "muse-mx9e6uib-70xb3v",
+      "name": "Sahir Champion",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-04 via Michael Angel Page inbox (ManyChat lead, batch 24).",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T19:44:16.883Z",
+      "muse": {
+        "createdAt": "2026-12-04T19:44:16.883Z",
+        "idempotencyKey": "f932a211-293a-4ea8-a048-f248ca2b8f56",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "13986333-1a2c-4997-8c6d-cb62cf6f8ecc"
+      }
+    },
+    {
+      "id": "muse-mx9e6uic-xgcxlk",
+      "name": "Cem Yesilada",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-04 via Michael Angel Page inbox (ManyChat lead, batch 24).",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T19:44:16.884Z",
+      "muse": {
+        "createdAt": "2026-12-04T19:44:16.884Z",
+        "idempotencyKey": "ded9ee5f-d8ad-4a3e-98b0-d36926f72f7a",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "13986333-1a2c-4997-8c6d-cb62cf6f8ecc"
+      }
     }
   ],
-  "lastUpdated": "2026-12-04T19:34:07.626Z"
+  "lastUpdated": "2026-12-04T19:44:16.884Z"
 }
