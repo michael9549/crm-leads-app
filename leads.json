@@ -71091,7 +71091,103 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "9c573cf3-1cd6-4d31-85fb-6e7272d62fc1"
       }
+    },
+    {
+      "id": "muse-mx9fdwex-5s3xce",
+      "name": "Kazi Islam",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-04 via Michael Angel Page inbox (ManyChat lead, batch 24).",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T20:17:45.561Z",
+      "muse": {
+        "createdAt": "2026-12-04T20:17:45.561Z",
+        "idempotencyKey": "30a3146b-f0d3-4966-b6a3-4f38c31e709a",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "03ef8661-0078-41b1-8c89-8a1086d787d0"
+      }
+    },
+    {
+      "id": "muse-mx9fdwey-lkw0f9",
+      "name": "Anthony Oliver",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-04 via Michael Angel Page inbox (ManyChat lead, batch 24).",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T20:17:45.562Z",
+      "muse": {
+        "createdAt": "2026-12-04T20:17:45.562Z",
+        "idempotencyKey": "170794a0-9f74-483e-a3b8-56d35a4130cf",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "03ef8661-0078-41b1-8c89-8a1086d787d0"
+      }
+    },
+    {
+      "id": "muse-mx9fdwey-ct9zvz",
+      "name": "Tony Asher",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-04 via Michael Angel Page inbox (ManyChat lead, batch 24).",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T20:17:45.562Z",
+      "muse": {
+        "createdAt": "2026-12-04T20:17:45.562Z",
+        "idempotencyKey": "34c659c8-60ad-4a4e-9a60-6bfdeb810669",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "03ef8661-0078-41b1-8c89-8a1086d787d0"
+      }
+    },
+    {
+      "id": "muse-mx9fdwez-7wq0q3",
+      "name": "Tosin Olaniran",
+      "email": "tosignandantino@yahoo.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-04 via Michael Angel Page inbox (ManyChat lead, batch 24).",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T20:17:45.563Z",
+      "muse": {
+        "createdAt": "2026-12-04T20:17:45.563Z",
+        "idempotencyKey": "f17d94fc-b949-42ee-9942-823db5129f61",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "03ef8661-0078-41b1-8c89-8a1086d787d0"
+      }
     }
   ],
-  "lastUpdated": "2026-12-04T20:08:55.457Z"
+  "lastUpdated": "2026-12-04T20:17:45.563Z"
 }
