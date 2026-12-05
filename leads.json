@@ -72891,7 +72891,31 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "5717accb-f902-4ed9-b99f-46591b9a4c1c"
       }
+    },
+    {
+      "id": "muse-mxazld2h-qep42r",
+      "name": "Paras Gogna",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-05",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-05 via Michael Angel Page inbox (ManyChat lead, batch 25).",
+      "lastModified": "2026-12-05",
+      "dateAdded": "2026-12-05",
+      "addedAt": "2026-12-05T22:31:12.233Z",
+      "muse": {
+        "createdAt": "2026-12-05T22:31:12.233Z",
+        "idempotencyKey": "fcb1079e-cc72-44a6-b348-e37c0930c55e",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "32626182-2a47-4489-b691-753eb2a7919d"
+      }
     }
   ],
-  "lastUpdated": "2026-12-05T22:17:09.632Z"
+  "lastUpdated": "2026-12-05T22:31:12.233Z"
 }
