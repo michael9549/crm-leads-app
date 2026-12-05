@@ -72195,7 +72195,103 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "c09f6ddc-6790-49fa-ba3d-fbbbeef20ff1"
       }
+    },
+    {
+      "id": "muse-mxavpsx1-54yydr",
+      "name": "Kenval Smith",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-05",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-05 via Michael Angel Page inbox (ManyChat lead, batch 25).",
+      "lastModified": "2026-12-05",
+      "dateAdded": "2026-12-05",
+      "addedAt": "2026-12-05T20:42:40.932Z",
+      "muse": {
+        "createdAt": "2026-12-05T20:42:40.932Z",
+        "idempotencyKey": "f3d5add6-bde1-47c4-b53a-eb3cd4e20d73",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "dec5b128-bf3c-4cd0-bb3d-3da16831e939"
+      }
+    },
+    {
+      "id": "muse-mxavpsx1-a8n11c",
+      "name": "Haydn Nicole Hislop",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-05",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-05 via Michael Angel Page inbox (ManyChat lead, batch 25).",
+      "lastModified": "2026-12-05",
+      "dateAdded": "2026-12-05",
+      "addedAt": "2026-12-05T20:42:40.933Z",
+      "muse": {
+        "createdAt": "2026-12-05T20:42:40.933Z",
+        "idempotencyKey": "ad857ac2-70f6-42a3-915a-56b838a23252",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "dec5b128-bf3c-4cd0-bb3d-3da16831e939"
+      }
+    },
+    {
+      "id": "muse-mxavpsx2-bofmcl",
+      "name": "Harold Mathes",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-05",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-05 via Michael Angel Page inbox (ManyChat lead, batch 25).",
+      "lastModified": "2026-12-05",
+      "dateAdded": "2026-12-05",
+      "addedAt": "2026-12-05T20:42:40.934Z",
+      "muse": {
+        "createdAt": "2026-12-05T20:42:40.934Z",
+        "idempotencyKey": "211c30aa-5f24-4843-9d6d-a27a894c37f8",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "dec5b128-bf3c-4cd0-bb3d-3da16831e939"
+      }
+    },
+    {
+      "id": "muse-mxavpsx2-izo1ua",
+      "name": "Ngati Poona",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-05",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-05 via Michael Angel Page inbox (ManyChat lead, batch 25).",
+      "lastModified": "2026-12-05",
+      "dateAdded": "2026-12-05",
+      "addedAt": "2026-12-05T20:42:40.934Z",
+      "muse": {
+        "createdAt": "2026-12-05T20:42:40.934Z",
+        "idempotencyKey": "8ffbc6f4-8ce6-4f95-bbc7-e3873d3fc136",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "dec5b128-bf3c-4cd0-bb3d-3da16831e939"
+      }
     }
   ],
-  "lastUpdated": "2026-12-05T20:25:27.779Z"
+  "lastUpdated": "2026-12-05T20:42:40.934Z"
 }
