@@ -73827,7 +73827,103 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "ee5767a5-0090-42a4-9aee-8105eb68dd02"
       }
+    },
+    {
+      "id": "muse-mxcdumb7-51jo1g",
+      "name": "Aremu Orin",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-06 via Michael Angel Page inbox (ManyChat lead, batch 26).",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T21:58:04.915Z",
+      "muse": {
+        "createdAt": "2026-12-06T21:58:04.915Z",
+        "idempotencyKey": "f36ed438-1afb-4666-8b07-58dbea3c11f0",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "66ca7626-b475-4e46-8091-940dc828fcda"
+      }
+    },
+    {
+      "id": "muse-mxcdumb8-t2mocz",
+      "name": "Jamie Steffensen",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-06 via Michael Angel Page inbox (ManyChat lead, batch 26).",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T21:58:04.916Z",
+      "muse": {
+        "createdAt": "2026-12-06T21:58:04.916Z",
+        "idempotencyKey": "5ba24bf0-e5f8-42f0-9951-47f317d2f63d",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "66ca7626-b475-4e46-8091-940dc828fcda"
+      }
+    },
+    {
+      "id": "muse-mxcdumb8-8eby8n",
+      "name": "Sud Tenneti",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-06 via Michael Angel Page inbox (ManyChat lead, batch 26).",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T21:58:04.916Z",
+      "muse": {
+        "createdAt": "2026-12-06T21:58:04.916Z",
+        "idempotencyKey": "e48ff3bb-2e84-45bb-84c4-31cd438460a9",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "66ca7626-b475-4e46-8091-940dc828fcda"
+      }
+    },
+    {
+      "id": "muse-mxcdumb9-w3ww4j",
+      "name": "Sejdin Bica",
+      "email": "fiermbrostar@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-06 via Michael Angel Page inbox (ManyChat lead, batch 26).",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T21:58:04.917Z",
+      "muse": {
+        "createdAt": "2026-12-06T21:58:04.917Z",
+        "idempotencyKey": "d364ad71-be38-4f7e-9790-983298fbe524",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "66ca7626-b475-4e46-8091-940dc828fcda"
+      }
     }
   ],
-  "lastUpdated": "2026-12-06T21:57:57.117Z"
+  "lastUpdated": "2026-12-06T21:58:04.917Z"
 }
