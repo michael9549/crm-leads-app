@@ -70620,20 +70620,29 @@
       "social": "facebook.com",
       "source": "Facebook Page",
       "status": "New Lead",
-      "videoSent": false,
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-04",
       "nextFollowUp": null,
       "notes": "Humor hook opener sent 2026-12-04 via Michael Angel Page inbox (ManyChat lead, batch 24).",
-      "lastModified": "2026-12-04",
+      "lastModified": "2026-12-06",
       "dateAdded": "2026-12-04",
       "addedAt": "2026-12-04T19:21:00.711Z",
       "muse": {
         "createdAt": "2026-12-04T19:21:00.711Z",
         "idempotencyKey": "834ba28a-3d33-4edd-a471-a47001d3b64f",
         "createdBy": "muse",
-        "batchIdempotencyKey": "b793250f-63d7-46df-867e-5a5fb3c3ff3b"
+        "batchIdempotencyKey": "b793250f-63d7-46df-867e-5a5fb3c3ff3b",
+        "edits": [
+          {
+            "idempotencyKey": "780edab5-6a59-4d97-bd16-d1be0790b6cd",
+            "editedAt": "2026-12-06T23:39:36.221Z",
+            "fields": [
+              "videoSent"
+            ]
+          }
+        ]
       }
     },
     {
@@ -74117,5 +74126,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-06T21:58:20.301Z"
+  "lastUpdated": "2026-12-06T23:39:36.221Z"
 }
