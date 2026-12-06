@@ -73491,7 +73491,103 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "8ed2c459-0702-49d9-a8f4-be431e209084"
       }
+    },
+    {
+      "id": "muse-mxcdu5qk-zxcwj3",
+      "name": "Aldridge Gray",
+      "email": "a_gray_31@yahoo.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-06 via Michael Angel Page inbox (ManyChat lead, batch 26).",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T21:57:43.436Z",
+      "muse": {
+        "createdAt": "2026-12-06T21:57:43.436Z",
+        "idempotencyKey": "3e77dccf-14f6-4d97-8585-69479b8026a9",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "c694879f-1c75-4ca9-adc8-dae671e0320b"
+      }
+    },
+    {
+      "id": "muse-mxcdu5ql-2o67qj",
+      "name": "Azfar Anis",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-06 via Michael Angel Page inbox (ManyChat lead, batch 26).",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T21:57:43.437Z",
+      "muse": {
+        "createdAt": "2026-12-06T21:57:43.437Z",
+        "idempotencyKey": "92432768-8e4e-4feb-9518-86384c137573",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "c694879f-1c75-4ca9-adc8-dae671e0320b"
+      }
+    },
+    {
+      "id": "muse-mxcdu5qm-pt97eb",
+      "name": "David Laws",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-06 via Michael Angel Page inbox (ManyChat lead, batch 26).",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T21:57:43.437Z",
+      "muse": {
+        "createdAt": "2026-12-06T21:57:43.437Z",
+        "idempotencyKey": "87b4f4b4-97c4-4511-b1a0-2b28848f15be",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "c694879f-1c75-4ca9-adc8-dae671e0320b"
+      }
+    },
+    {
+      "id": "muse-mxcdu5qm-7y1vga",
+      "name": "Greg Morgan",
+      "email": "greg@firestarmedia.tv",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-06 via Michael Angel Page inbox (ManyChat lead, batch 26).",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T21:57:43.438Z",
+      "muse": {
+        "createdAt": "2026-12-06T21:57:43.438Z",
+        "idempotencyKey": "c8f35596-a2ad-49aa-8c5b-e6e51625062d",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "c694879f-1c75-4ca9-adc8-dae671e0320b"
+      }
     }
   ],
-  "lastUpdated": "2026-12-06T21:57:35.694Z"
+  "lastUpdated": "2026-12-06T21:57:43.439Z"
 }
