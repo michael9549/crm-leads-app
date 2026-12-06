@@ -74043,7 +74043,79 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "f4e782a8-8cda-40a6-ab21-f4020496ac1a"
       }
+    },
+    {
+      "id": "muse-mxcduy6j-sroo9q",
+      "name": "Dalarien Gee",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-06 via Michael Angel Page inbox (ManyChat lead, batch 26).",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T21:58:20.271Z",
+      "muse": {
+        "createdAt": "2026-12-06T21:58:20.271Z",
+        "idempotencyKey": "117fb894-acb1-4668-b764-1516906b7805",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "7c544c9b-6519-4daa-a6d9-a3a50c4b980f"
+      }
+    },
+    {
+      "id": "muse-mxcduy6k-wwmr4h",
+      "name": "Yahaya Maiza",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-06 via Michael Angel Page inbox (ManyChat lead, batch 26).",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T21:58:20.300Z",
+      "muse": {
+        "createdAt": "2026-12-06T21:58:20.300Z",
+        "idempotencyKey": "cf81f702-f2f0-4ec3-8f5e-742ea2e29124",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "7c544c9b-6519-4daa-a6d9-a3a50c4b980f"
+      }
+    },
+    {
+      "id": "muse-mxcduy6l-zgcvba",
+      "name": "Scott Bond",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": null,
+      "notes": "Humor hook opener sent 2026-12-06 via Michael Angel Page inbox (ManyChat lead, batch 26).",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T21:58:20.300Z",
+      "muse": {
+        "createdAt": "2026-12-06T21:58:20.300Z",
+        "idempotencyKey": "eb1508ac-4841-4f42-97f5-2a1194e020a8",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "7c544c9b-6519-4daa-a6d9-a3a50c4b980f"
+      }
     }
   ],
-  "lastUpdated": "2026-12-06T21:58:11.777Z"
+  "lastUpdated": "2026-12-06T21:58:20.301Z"
 }
