@@ -75093,7 +75093,127 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "fc75c080-3e3c-40e2-9e6e-f8e7e9916677"
       }
+    },
+    {
+      "id": "muse-mxdrb5mm-pdiozv",
+      "name": "Tyrone Loving",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-07 via Michael Angel Page inbox (ManyChat lead, batch 27).",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T21:02:37.630Z",
+      "muse": {
+        "createdAt": "2026-12-07T21:02:37.630Z",
+        "idempotencyKey": "beb45d15-e444-4f69-95cb-5af80f6a5351",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "b31a2e43-2084-419b-9db1-8c22d8529752"
+      }
+    },
+    {
+      "id": "muse-mxdrb5mn-ndn7wc",
+      "name": "Raul Rivera",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-07 via Michael Angel Page inbox (ManyChat lead, batch 27).",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T21:02:37.631Z",
+      "muse": {
+        "createdAt": "2026-12-07T21:02:37.631Z",
+        "idempotencyKey": "e3991329-35c6-495c-82cf-8ba7eb63e83e",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "b31a2e43-2084-419b-9db1-8c22d8529752"
+      }
+    },
+    {
+      "id": "muse-mxdrb5ms-1ina2k",
+      "name": "Tumi Nake",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-07 via Michael Angel Page inbox (ManyChat lead, batch 27).",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T21:02:37.636Z",
+      "muse": {
+        "createdAt": "2026-12-07T21:02:37.636Z",
+        "idempotencyKey": "c63f6362-4112-4442-8ee5-407b5fb704e5",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "b31a2e43-2084-419b-9db1-8c22d8529752"
+      }
+    },
+    {
+      "id": "muse-mxdrb5mt-joo59j",
+      "name": "Wesley Readdick",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-07 via Michael Angel Page inbox (ManyChat lead, batch 27).",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T21:02:37.637Z",
+      "muse": {
+        "createdAt": "2026-12-07T21:02:37.637Z",
+        "idempotencyKey": "98f2ea2f-ada0-487b-ab4e-3c76b145ff0a",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "b31a2e43-2084-419b-9db1-8c22d8529752"
+      }
+    },
+    {
+      "id": "muse-mxdrb5mt-7xevnz",
+      "name": "Cornell Presley",
+      "email": "presleycornell@yahoo.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-07 via Michael Angel Page inbox (ManyChat lead, batch 27).",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T21:02:37.637Z",
+      "muse": {
+        "createdAt": "2026-12-07T21:02:37.637Z",
+        "idempotencyKey": "4eca9b80-b1d2-48fc-9bd3-8ddc14d55506",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "b31a2e43-2084-419b-9db1-8c22d8529752"
+      }
     }
   ],
-  "lastUpdated": "2026-12-07T21:02:28.681Z"
+  "lastUpdated": "2026-12-07T21:02:37.638Z"
 }
