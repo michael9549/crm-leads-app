@@ -74373,7 +74373,127 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "4cbfeb13-2abe-4e3d-bd7f-4303186fb14b"
       }
+    },
+    {
+      "id": "muse-mxdra0v0-f3upym",
+      "name": "Kohuroa Ruwhiu",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-07 via Michael Angel Page inbox (ManyChat lead, batch 27).",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T21:01:44.796Z",
+      "muse": {
+        "createdAt": "2026-12-07T21:01:44.796Z",
+        "idempotencyKey": "5a0dee4e-76ce-41f2-a201-7a5d02f7125e",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "6ca538b4-68c6-4703-96de-37e6730006cf"
+      }
+    },
+    {
+      "id": "muse-mxdra0v1-h9n9z1",
+      "name": "Andrew Young",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-07 via Michael Angel Page inbox (ManyChat lead, batch 27).",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T21:01:44.797Z",
+      "muse": {
+        "createdAt": "2026-12-07T21:01:44.797Z",
+        "idempotencyKey": "6e6c4ce6-34d5-4547-a730-ca730cdcd7a8",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "6ca538b4-68c6-4703-96de-37e6730006cf"
+      }
+    },
+    {
+      "id": "muse-mxdra0v2-dwuatz",
+      "name": "Lion Sabua",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-07 via Michael Angel Page inbox (ManyChat lead, batch 27).",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T21:01:44.798Z",
+      "muse": {
+        "createdAt": "2026-12-07T21:01:44.798Z",
+        "idempotencyKey": "570068dc-9e3f-430b-851d-a2561a8ac330",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "6ca538b4-68c6-4703-96de-37e6730006cf"
+      }
+    },
+    {
+      "id": "muse-mxdra0v2-jpwknr",
+      "name": "Torben Westergaard Jensen",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-07 via Michael Angel Page inbox (ManyChat lead, batch 27).",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T21:01:44.798Z",
+      "muse": {
+        "createdAt": "2026-12-07T21:01:44.798Z",
+        "idempotencyKey": "765a8acc-c1dd-417a-9552-47c4d2c76d8b",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "6ca538b4-68c6-4703-96de-37e6730006cf"
+      }
+    },
+    {
+      "id": "muse-mxdra0v3-g5w4xp",
+      "name": "Valdez Ketchum",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-07 via Michael Angel Page inbox (ManyChat lead, batch 27).",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T21:01:44.799Z",
+      "muse": {
+        "createdAt": "2026-12-07T21:01:44.799Z",
+        "idempotencyKey": "eb97730c-4530-411e-9a18-ad129ea55ffb",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "6ca538b4-68c6-4703-96de-37e6730006cf"
+      }
     }
   ],
-  "lastUpdated": "2026-12-07T21:01:35.122Z"
+  "lastUpdated": "2026-12-07T21:01:44.799Z"
 }
