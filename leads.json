@@ -75213,7 +75213,127 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "b31a2e43-2084-419b-9db1-8c22d8529752"
       }
+    },
+    {
+      "id": "muse-mxdrbci2-nf6pus",
+      "name": "Rek Ada",
+      "email": "rekada1988@icloud.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-07 via Michael Angel Page inbox (ManyChat lead, batch 27).",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T21:02:46.538Z",
+      "muse": {
+        "createdAt": "2026-12-07T21:02:46.538Z",
+        "idempotencyKey": "16fcd967-4ee1-46a5-bb8f-f90c307ba487",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "75b77935-0bfb-4376-bac7-7a52c943b1eb"
+      }
+    },
+    {
+      "id": "muse-mxdrbci4-bcc21m",
+      "name": "Ray Rod",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-07 via Michael Angel Page inbox (ManyChat lead, batch 27).",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T21:02:46.539Z",
+      "muse": {
+        "createdAt": "2026-12-07T21:02:46.539Z",
+        "idempotencyKey": "bf8117eb-bf82-437b-a601-ecc2b68b6535",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "75b77935-0bfb-4376-bac7-7a52c943b1eb"
+      }
+    },
+    {
+      "id": "muse-mxdrbci4-6l8qvi",
+      "name": "Felton Price",
+      "email": "Felton007.fp@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-07 via Michael Angel Page inbox (ManyChat lead, batch 27).",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T21:02:46.540Z",
+      "muse": {
+        "createdAt": "2026-12-07T21:02:46.540Z",
+        "idempotencyKey": "c4d78b91-b15d-4a18-a9f4-7b1cc1571d5b",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "75b77935-0bfb-4376-bac7-7a52c943b1eb"
+      }
+    },
+    {
+      "id": "muse-mxdrbci5-amklwl",
+      "name": "Keith Price",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-07 via Michael Angel Page inbox (ManyChat lead, batch 27).",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T21:02:46.541Z",
+      "muse": {
+        "createdAt": "2026-12-07T21:02:46.541Z",
+        "idempotencyKey": "79bf96c9-fa91-4e78-89c3-98d6c77df31e",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "75b77935-0bfb-4376-bac7-7a52c943b1eb"
+      }
+    },
+    {
+      "id": "muse-mxdrbci6-hwfubp",
+      "name": "Shawn Tony",
+      "email": "shawntonys@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-07 via Michael Angel Page inbox (ManyChat lead, batch 27).",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T21:02:46.542Z",
+      "muse": {
+        "createdAt": "2026-12-07T21:02:46.542Z",
+        "idempotencyKey": "edd001a9-a811-4a3d-9f5f-5f58aa68e132",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "75b77935-0bfb-4376-bac7-7a52c943b1eb"
+      }
     }
   ],
-  "lastUpdated": "2026-12-07T21:02:37.638Z"
+  "lastUpdated": "2026-12-07T21:02:46.542Z"
 }
