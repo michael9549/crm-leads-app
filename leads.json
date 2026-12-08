@@ -76053,7 +76053,127 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "e256ac5f-6f3a-4d41-95a2-c9a25d4f0f10"
       }
+    },
+    {
+      "id": "muse-mxf79yit-45wj3b",
+      "name": "Ed Benoit",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-08 via Michael Angel Page inbox (ManyChat lead, batch 28).",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T21:17:21.797Z",
+      "muse": {
+        "createdAt": "2026-12-08T21:17:21.797Z",
+        "idempotencyKey": "e4aaa12c-97d7-40a5-9edc-6d128a7ab7f6",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "7ba4ed7f-d6c8-4694-8d68-142b9decd5bd"
+      }
+    },
+    {
+      "id": "muse-mxf79yiu-jr1r8v",
+      "name": "Noel Randolfo Montes Ayala",
+      "email": "noel.r.montes@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-08 via Michael Angel Page inbox (ManyChat lead, batch 28).",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T21:17:21.798Z",
+      "muse": {
+        "createdAt": "2026-12-08T21:17:21.798Z",
+        "idempotencyKey": "bf2eee28-a36f-474d-abfd-317c5a09a42d",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "7ba4ed7f-d6c8-4694-8d68-142b9decd5bd"
+      }
+    },
+    {
+      "id": "muse-mxf79yiv-9346bd",
+      "name": "Stephen Wilson",
+      "email": "srwilson87@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-08 via Michael Angel Page inbox (ManyChat lead, batch 28).",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T21:17:21.799Z",
+      "muse": {
+        "createdAt": "2026-12-08T21:17:21.799Z",
+        "idempotencyKey": "5bacadc6-fb01-4642-95cc-cc0f975ea8bb",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "7ba4ed7f-d6c8-4694-8d68-142b9decd5bd"
+      }
+    },
+    {
+      "id": "muse-mxf79yiw-ovsieo",
+      "name": "Jeremy Morell",
+      "email": "morell.jez2724@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-08 via Michael Angel Page inbox (ManyChat lead, batch 28).",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T21:17:21.799Z",
+      "muse": {
+        "createdAt": "2026-12-08T21:17:21.799Z",
+        "idempotencyKey": "a1c0e065-0e4c-43ab-8e43-7899c12a1fbb",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "7ba4ed7f-d6c8-4694-8d68-142b9decd5bd"
+      }
+    },
+    {
+      "id": "muse-mxf79yiw-eldwzb",
+      "name": "Inzamam Ul Haq",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-08 via Michael Angel Page inbox (ManyChat lead, batch 28).",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T21:17:21.800Z",
+      "muse": {
+        "createdAt": "2026-12-08T21:17:21.800Z",
+        "idempotencyKey": "d154699f-46c3-4ff0-880c-5446489abae7",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "7ba4ed7f-d6c8-4694-8d68-142b9decd5bd"
+      }
     }
   ],
-  "lastUpdated": "2026-12-08T21:17:11.082Z"
+  "lastUpdated": "2026-12-08T21:17:21.800Z"
 }
