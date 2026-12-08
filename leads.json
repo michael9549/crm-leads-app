@@ -75693,7 +75693,127 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "0c626b34-cb43-4873-b8cd-28a1446be8f8"
       }
+    },
+    {
+      "id": "muse-mxf7991n-oqeodd",
+      "name": "Eli Bonnie",
+      "email": "Eli.bonnie@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-08 via Michael Angel Page inbox (ManyChat lead, batch 28).",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T21:16:48.779Z",
+      "muse": {
+        "createdAt": "2026-12-08T21:16:48.779Z",
+        "idempotencyKey": "00980c18-02d2-43e0-89ec-921859c08eb9",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "2e68b01d-240a-43fb-bd16-094a391d4c3b"
+      }
+    },
+    {
+      "id": "muse-mxf7991o-joi5xj",
+      "name": "Zondiwe Msolomba",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-08 via Michael Angel Page inbox (ManyChat lead, batch 28).",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T21:16:48.780Z",
+      "muse": {
+        "createdAt": "2026-12-08T21:16:48.780Z",
+        "idempotencyKey": "3da29a92-7b83-403e-9b07-e7c0729cf7fa",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "2e68b01d-240a-43fb-bd16-094a391d4c3b"
+      }
+    },
+    {
+      "id": "muse-mxf7991p-kphvcv",
+      "name": "Rashad Parlae Albright",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-08 via Michael Angel Page inbox (ManyChat lead, batch 28).",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T21:16:48.781Z",
+      "muse": {
+        "createdAt": "2026-12-08T21:16:48.781Z",
+        "idempotencyKey": "82b831cc-8c34-44f9-be74-1ba8409a5dea",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "2e68b01d-240a-43fb-bd16-094a391d4c3b"
+      }
+    },
+    {
+      "id": "muse-mxf7991p-v8sjmf",
+      "name": "Rasool Murarsheed",
+      "email": "Trusty1229@protonmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-08 via Michael Angel Page inbox (ManyChat lead, batch 28).",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T21:16:48.781Z",
+      "muse": {
+        "createdAt": "2026-12-08T21:16:48.781Z",
+        "idempotencyKey": "6d6b59d4-9da3-40c2-a821-94a3d642582b",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "2e68b01d-240a-43fb-bd16-094a391d4c3b"
+      }
+    },
+    {
+      "id": "muse-mxf7991q-5qu0wq",
+      "name": "Noah's Ark Transport",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-08 via Michael Angel Page inbox (ManyChat lead, batch 28).",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T21:16:48.782Z",
+      "muse": {
+        "createdAt": "2026-12-08T21:16:48.782Z",
+        "idempotencyKey": "087ee996-356a-489a-812b-1a23a080db71",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "2e68b01d-240a-43fb-bd16-094a391d4c3b"
+      }
     }
   ],
-  "lastUpdated": "2026-12-08T21:16:39.471Z"
+  "lastUpdated": "2026-12-08T21:16:48.782Z"
 }
