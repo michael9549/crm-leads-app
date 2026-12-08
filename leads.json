@@ -75453,7 +75453,127 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "e5ff80d7-cbc3-4183-84cd-be4bcaeac822"
       }
+    },
+    {
+      "id": "muse-mxf78u51-lx4m2x",
+      "name": "Michael Suschak",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-08 via Michael Angel Page inbox (ManyChat lead, batch 28).",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T21:16:29.460Z",
+      "muse": {
+        "createdAt": "2026-12-08T21:16:29.460Z",
+        "idempotencyKey": "b8efeefd-13ca-4fa6-bf48-a9abdfe72e02",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "484252b8-2d03-4e28-820c-736507aabb7a"
+      }
+    },
+    {
+      "id": "muse-mxf78u51-o74awl",
+      "name": "Steve Grant",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-08 via Michael Angel Page inbox (ManyChat lead, batch 28).",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T21:16:29.461Z",
+      "muse": {
+        "createdAt": "2026-12-08T21:16:29.461Z",
+        "idempotencyKey": "2a68138e-99eb-4e35-82be-a95412c7e566",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "484252b8-2d03-4e28-820c-736507aabb7a"
+      }
+    },
+    {
+      "id": "muse-mxf78u52-3iciw3",
+      "name": "Tina Looney-nunez",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-08 via Michael Angel Page inbox (ManyChat lead, batch 28).",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T21:16:29.462Z",
+      "muse": {
+        "createdAt": "2026-12-08T21:16:29.462Z",
+        "idempotencyKey": "93281603-3c64-450c-9e32-dc9cacd1bcf4",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "484252b8-2d03-4e28-820c-736507aabb7a"
+      }
+    },
+    {
+      "id": "muse-mxf78u52-x3bd2x",
+      "name": "Timothy Tate",
+      "email": "timothypaultate@yahoo.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-08 via Michael Angel Page inbox (ManyChat lead, batch 28).",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T21:16:29.462Z",
+      "muse": {
+        "createdAt": "2026-12-08T21:16:29.462Z",
+        "idempotencyKey": "504435e8-0db7-43d6-bb03-12eb8833b3e4",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "484252b8-2d03-4e28-820c-736507aabb7a"
+      }
+    },
+    {
+      "id": "muse-mxf78u53-1i468e",
+      "name": "Christopher Whitley",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-08 via Michael Angel Page inbox (ManyChat lead, batch 28).",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T21:16:29.463Z",
+      "muse": {
+        "createdAt": "2026-12-08T21:16:29.463Z",
+        "idempotencyKey": "4d5141a0-60a8-41cc-b451-f3499970f033",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "484252b8-2d03-4e28-820c-736507aabb7a"
+      }
     }
   ],
-  "lastUpdated": "2026-12-08T21:16:18.268Z"
+  "lastUpdated": "2026-12-08T21:16:29.464Z"
 }
