@@ -75813,7 +75813,127 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "2e68b01d-240a-43fb-bd16-094a391d4c3b"
       }
+    },
+    {
+      "id": "muse-mxf79gln-5lq1q3",
+      "name": "Robert Grieco",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-08 via Michael Angel Page inbox (ManyChat lead, batch 28).",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T21:16:58.571Z",
+      "muse": {
+        "createdAt": "2026-12-08T21:16:58.571Z",
+        "idempotencyKey": "cd703241-bc16-4e63-b482-14351ee34244",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "1899d369-dd15-45c8-96ab-912d65d769e3"
+      }
+    },
+    {
+      "id": "muse-mxf79glo-hbtirb",
+      "name": "Jason Pugh",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-08 via Michael Angel Page inbox (ManyChat lead, batch 28).",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T21:16:58.572Z",
+      "muse": {
+        "createdAt": "2026-12-08T21:16:58.572Z",
+        "idempotencyKey": "0499086a-4de6-4213-b060-4d4f305a2e0d",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "1899d369-dd15-45c8-96ab-912d65d769e3"
+      }
+    },
+    {
+      "id": "muse-mxf79glo-tgt5pq",
+      "name": "Gzim N Shayma Sinan",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-08 via Michael Angel Page inbox (ManyChat lead, batch 28).",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T21:16:58.572Z",
+      "muse": {
+        "createdAt": "2026-12-08T21:16:58.572Z",
+        "idempotencyKey": "bb067799-7744-417d-86af-60d8dea9ed05",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "1899d369-dd15-45c8-96ab-912d65d769e3"
+      }
+    },
+    {
+      "id": "muse-mxf79glp-ple0sn",
+      "name": "Tanya Firman",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-08 via Michael Angel Page inbox (ManyChat lead, batch 28).",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T21:16:58.573Z",
+      "muse": {
+        "createdAt": "2026-12-08T21:16:58.573Z",
+        "idempotencyKey": "295fdb38-9462-44a3-a6bc-db8c83eca396",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "1899d369-dd15-45c8-96ab-912d65d769e3"
+      }
+    },
+    {
+      "id": "muse-mxf79glp-15qcoc",
+      "name": "Derrick DaMan Anderson",
+      "email": "Andersoninvestingllc@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-08 via Michael Angel Page inbox (ManyChat lead, batch 28).",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T21:16:58.573Z",
+      "muse": {
+        "createdAt": "2026-12-08T21:16:58.573Z",
+        "idempotencyKey": "bc797117-5631-4a01-a547-36d4988db1ee",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "1899d369-dd15-45c8-96ab-912d65d769e3"
+      }
     }
   ],
-  "lastUpdated": "2026-12-08T21:16:48.782Z"
+  "lastUpdated": "2026-12-08T21:16:58.574Z"
 }
