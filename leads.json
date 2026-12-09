@@ -76605,7 +76605,103 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "b9d95ce6-7ee7-4a84-82cc-ec102337ffbb"
       }
+    },
+    {
+      "id": "muse-mxgpj390-384yij",
+      "name": "Smog Chidubem",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:36:07.091Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:36:07.091Z",
+        "idempotencyKey": "1d23f370-16dd-4393-a126-a51ce94c60c0",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "0e657161-375e-467a-900c-1d5f51277cc2"
+      }
+    },
+    {
+      "id": "muse-mxgpj390-0tgojd",
+      "name": "Lamar Davis",
+      "email": "lamard1975@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:36:07.092Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:36:07.092Z",
+        "idempotencyKey": "c26bccc3-781f-4d01-9e0a-87b8ee5b0a2f",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "0e657161-375e-467a-900c-1d5f51277cc2"
+      }
+    },
+    {
+      "id": "muse-mxgpj392-0p4haz",
+      "name": "Aneta Lupeska",
+      "email": "aneta.lupeska@hotmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:36:07.094Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:36:07.094Z",
+        "idempotencyKey": "0096e962-b84e-4186-9a83-af7f8cd80e1a",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "0e657161-375e-467a-900c-1d5f51277cc2"
+      }
+    },
+    {
+      "id": "muse-mxgpj393-029cp8",
+      "name": "Chathura Perera",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:36:07.095Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:36:07.095Z",
+        "idempotencyKey": "9f7d0dd2-675e-44d6-8956-888946976ac9",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "0e657161-375e-467a-900c-1d5f51277cc2"
+      }
     }
   ],
-  "lastUpdated": "2026-12-09T22:35:59.977Z"
+  "lastUpdated": "2026-12-09T22:36:07.095Z"
 }
