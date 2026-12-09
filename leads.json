@@ -76821,7 +76821,127 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "f89f6827-03f5-4658-b6e5-c937f395ee0e"
       }
+    },
+    {
+      "id": "muse-mxgpjh86-gea4yh",
+      "name": "Andrew Death",
+      "email": "deathy333@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:36:25.206Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:36:25.206Z",
+        "idempotencyKey": "5b9d4e5a-e87e-43b5-8d14-c152c08f2cc0",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "4fd29525-9f58-4e26-b3c9-fb3c4f9b591a"
+      }
+    },
+    {
+      "id": "muse-mxgpjh87-mqxoio",
+      "name": "Darlene Branson Vines",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:36:25.207Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:36:25.207Z",
+        "idempotencyKey": "526bc90f-892e-400d-83b6-a03cab3278c1",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "4fd29525-9f58-4e26-b3c9-fb3c4f9b591a"
+      }
+    },
+    {
+      "id": "muse-mxgpjh88-krl51j",
+      "name": "Terry Manion",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:36:25.208Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:36:25.208Z",
+        "idempotencyKey": "4157bc0a-b812-44f6-b7c4-0f54bb582b48",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "4fd29525-9f58-4e26-b3c9-fb3c4f9b591a"
+      }
+    },
+    {
+      "id": "muse-mxgpjh88-vpq5oj",
+      "name": "Francis Duffin",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:36:25.208Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:36:25.208Z",
+        "idempotencyKey": "c5a2072c-dbaf-4258-90dd-bcff10236659",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "4fd29525-9f58-4e26-b3c9-fb3c4f9b591a"
+      }
+    },
+    {
+      "id": "muse-mxgpjh89-dhu7p8",
+      "name": "Nikolaj Ivanov",
+      "email": "nikolayivanov408@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:36:25.209Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:36:25.209Z",
+        "idempotencyKey": "fb638d51-1004-488b-a38a-4d273f85198f",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "4fd29525-9f58-4e26-b3c9-fb3c4f9b591a"
+      }
     }
   ],
-  "lastUpdated": "2026-12-09T22:36:15.850Z"
+  "lastUpdated": "2026-12-09T22:36:25.209Z"
 }
