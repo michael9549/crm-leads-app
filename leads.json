@@ -77637,7 +77637,103 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "6acf5f71-2232-4e87-9cc4-ce6eaaff507d"
       }
+    },
+    {
+      "id": "muse-mxgpkv2i-ziqo65",
+      "name": "Jose Lao",
+      "email": "joemlao10@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:37:29.802Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:37:29.802Z",
+        "idempotencyKey": "01f018be-1294-4de1-bcd5-b4e09972d493",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "b9ccd9d2-39c5-4a7e-81fd-686f86361664"
+      }
+    },
+    {
+      "id": "muse-mxgpkv2k-6993ff",
+      "name": "Charles 'Mole' Miller",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:37:29.803Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:37:29.803Z",
+        "idempotencyKey": "6e2afe11-d9b6-4582-9e61-3fb6d8be358f",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "b9ccd9d2-39c5-4a7e-81fd-686f86361664"
+      }
+    },
+    {
+      "id": "muse-mxgpkv2k-1npzo3",
+      "name": "Bo Campasano",
+      "email": "campaltd@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:37:29.804Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:37:29.804Z",
+        "idempotencyKey": "f6cc6f37-5133-4672-97f6-b2f366294bca",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "b9ccd9d2-39c5-4a7e-81fd-686f86361664"
+      }
+    },
+    {
+      "id": "muse-mxgpkv2l-84thxt",
+      "name": "Predrag Grujo",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:37:29.805Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:37:29.805Z",
+        "idempotencyKey": "677c2454-e67c-42b1-babc-3b83fb829159",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "b9ccd9d2-39c5-4a7e-81fd-686f86361664"
+      }
     }
   ],
-  "lastUpdated": "2026-12-09T22:37:20.573Z"
+  "lastUpdated": "2026-12-09T22:37:29.805Z"
 }
