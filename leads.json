@@ -77181,7 +77181,127 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "49495c32-ee3d-4dd1-a689-1bfb246319ef"
       }
+    },
+    {
+      "id": "muse-mxgpk3kp-l2zr0n",
+      "name": "Brian Hanashiro",
+      "email": "bhana808@yahoo.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:36:54.169Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:36:54.169Z",
+        "idempotencyKey": "20146800-7922-4821-92ad-60b8c864497f",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "20f8f600-e490-47ba-805e-b1a0cbb7ce87"
+      }
+    },
+    {
+      "id": "muse-mxgpk3kq-qr8kjg",
+      "name": "Cynthia Ann Wolfe",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:36:54.170Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:36:54.170Z",
+        "idempotencyKey": "9963e824-ee7f-446d-8dab-d73fb11a2ff9",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "20f8f600-e490-47ba-805e-b1a0cbb7ce87"
+      }
+    },
+    {
+      "id": "muse-mxgpk3kr-xy9myn",
+      "name": "Stephanie Transue",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:36:54.171Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:36:54.171Z",
+        "idempotencyKey": "31bd2a80-31b0-4403-8795-7aa280695b07",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "20f8f600-e490-47ba-805e-b1a0cbb7ce87"
+      }
+    },
+    {
+      "id": "muse-mxgpk3kr-ujz6xo",
+      "name": "John Abernathy",
+      "email": "johnlewis14@yahoo.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:36:54.171Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:36:54.171Z",
+        "idempotencyKey": "11345a15-ac34-4bb0-b659-d3ed95ad1ef6",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "20f8f600-e490-47ba-805e-b1a0cbb7ce87"
+      }
+    },
+    {
+      "id": "muse-mxgpk3ks-2mhy29",
+      "name": "Lee Walker",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:36:54.172Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:36:54.172Z",
+        "idempotencyKey": "4af3ac3c-3e70-4b96-af61-3864edb2120f",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "20f8f600-e490-47ba-805e-b1a0cbb7ce87"
+      }
     }
   ],
-  "lastUpdated": "2026-12-09T22:36:44.086Z"
+  "lastUpdated": "2026-12-09T22:36:54.172Z"
 }
