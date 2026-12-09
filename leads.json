@@ -76533,7 +76533,79 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "02f92591-82ad-483a-b15f-92feb1f6648d"
       }
+    },
+    {
+      "id": "muse-mxgpixrb-zuhi0j",
+      "name": "Fontam Djata",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:35:59.947Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:35:59.947Z",
+        "idempotencyKey": "a1953440-0afd-4767-b912-6c90bbe51cc8",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "b9d95ce6-7ee7-4a84-82cc-ec102337ffbb"
+      }
+    },
+    {
+      "id": "muse-mxgpixrc-jvtwab",
+      "name": "David Štabej",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:35:59.976Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:35:59.976Z",
+        "idempotencyKey": "47579217-6adc-4f96-af35-d47a77357de2",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "b9d95ce6-7ee7-4a84-82cc-ec102337ffbb"
+      }
+    },
+    {
+      "id": "muse-mxgpixrd-gwu2qk",
+      "name": "Emml Asiedu",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:35:59.977Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:35:59.977Z",
+        "idempotencyKey": "08c5569c-630d-414a-9f2e-4546768aaf55",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "b9d95ce6-7ee7-4a84-82cc-ec102337ffbb"
+      }
     }
   ],
-  "lastUpdated": "2026-12-08T21:17:49.595Z"
+  "lastUpdated": "2026-12-09T22:35:59.977Z"
 }
