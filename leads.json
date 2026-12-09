@@ -77061,7 +77061,127 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "96ffd05a-3cc5-4874-81a7-d8a9b52aecff"
       }
+    },
+    {
+      "id": "muse-mxgpjvsk-vg45wp",
+      "name": "Daan Goessens",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:36:44.084Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:36:44.084Z",
+        "idempotencyKey": "eea59337-991a-4a71-8815-052e2a83158c",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "49495c32-ee3d-4dd1-a689-1bfb246319ef"
+      }
+    },
+    {
+      "id": "muse-mxgpjvsl-7dqjbl",
+      "name": "Lee Krish",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:36:44.085Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:36:44.085Z",
+        "idempotencyKey": "6910f130-7b30-4fb4-bca6-fe03a16b29db",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "49495c32-ee3d-4dd1-a689-1bfb246319ef"
+      }
+    },
+    {
+      "id": "muse-mxgpjvsl-354rqh",
+      "name": "Ivan Oosthuysen",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:36:44.085Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:36:44.085Z",
+        "idempotencyKey": "6c8c3c7b-69ff-429a-98a7-bb411416238f",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "49495c32-ee3d-4dd1-a689-1bfb246319ef"
+      }
+    },
+    {
+      "id": "muse-mxgpjvsm-lo0hhh",
+      "name": "Ikther Jaigirder",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:36:44.086Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:36:44.086Z",
+        "idempotencyKey": "6f6024c4-4587-46f6-90b7-0c5bc70a9644",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "49495c32-ee3d-4dd1-a689-1bfb246319ef"
+      }
+    },
+    {
+      "id": "muse-mxgpjvsm-3468ge",
+      "name": "Cephas Lemba",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:36:44.086Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:36:44.086Z",
+        "idempotencyKey": "95149763-baca-4998-834e-42bdbf53c749",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "49495c32-ee3d-4dd1-a689-1bfb246319ef"
+      }
     }
   ],
-  "lastUpdated": "2026-12-09T22:36:34.469Z"
+  "lastUpdated": "2026-12-09T22:36:44.086Z"
 }
