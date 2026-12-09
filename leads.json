@@ -77421,7 +77421,103 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "696a9268-1fce-4172-9d0a-a76f84f655aa"
       }
+    },
+    {
+      "id": "muse-mxgpkhnn-fus8da",
+      "name": "Gareth Phillips",
+      "email": "Gareth.phillips50@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:37:12.419Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:37:12.419Z",
+        "idempotencyKey": "4f5240c7-0bd1-4a92-9d4a-dbebf5a80534",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "219df1fc-6fd5-46b9-9eb1-86549fd02f2e"
+      }
+    },
+    {
+      "id": "muse-mxgpkhno-c10jg5",
+      "name": "Bob Williams",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:37:12.420Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:37:12.420Z",
+        "idempotencyKey": "5dca6eb0-7c0f-4f27-acf1-b101a8598002",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "219df1fc-6fd5-46b9-9eb1-86549fd02f2e"
+      }
+    },
+    {
+      "id": "muse-mxgpkhnp-lzkclj",
+      "name": "Adimaan Ahmed",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:37:12.421Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:37:12.421Z",
+        "idempotencyKey": "a73817cc-4741-4f42-a10d-36920b532fbf",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "219df1fc-6fd5-46b9-9eb1-86549fd02f2e"
+      }
+    },
+    {
+      "id": "muse-mxgpkhnq-1l73g3",
+      "name": "Illinoi Gordan",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "Still trading hook image opener sent 2026-12-09 via Michael Angel Page inbox (ManyChat lead, batch 29).",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T22:37:12.422Z",
+      "muse": {
+        "createdAt": "2026-12-09T22:37:12.422Z",
+        "idempotencyKey": "4010bd1f-b69f-4f92-88d1-0ee48cbd58a0",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "219df1fc-6fd5-46b9-9eb1-86549fd02f2e"
+      }
     }
   ],
-  "lastUpdated": "2026-12-09T22:37:03.337Z"
+  "lastUpdated": "2026-12-09T22:37:12.422Z"
 }
