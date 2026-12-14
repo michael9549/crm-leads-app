@@ -81567,20 +81567,29 @@
       "social": "facebook.com",
       "source": "Facebook Page",
       "status": "New Lead",
-      "videoSent": false,
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-13",
       "nextFollowUp": null,
       "notes": "Page opener sent 2026-12-13 via Michael Angel Page inbox (ManyChat lead, batch 33).",
-      "lastModified": "2026-12-13",
+      "lastModified": "2026-12-14",
       "dateAdded": "2026-12-13",
       "addedAt": "2026-12-13T21:23:38.470Z",
       "muse": {
         "createdAt": "2026-12-13T21:23:38.470Z",
         "idempotencyKey": "a2025c7d-7cec-432f-beea-d86684837ff5",
         "createdBy": "muse",
-        "batchIdempotencyKey": "bb46b53f-9025-4873-a24b-27bd99d5dea8"
+        "batchIdempotencyKey": "bb46b53f-9025-4873-a24b-27bd99d5dea8",
+        "edits": [
+          {
+            "idempotencyKey": "alex-nanda-link-sent-2026-12-14",
+            "editedAt": "2026-12-14T09:10:24.932Z",
+            "fields": [
+              "videoSent"
+            ]
+          }
+        ]
       }
     },
     {
@@ -82544,5 +82553,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-13T21:24:46.962Z"
+  "lastUpdated": "2026-12-14T09:10:24.932Z"
 }
