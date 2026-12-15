@@ -81976,20 +81976,29 @@
       "social": "facebook.com",
       "source": "Facebook Page",
       "status": "New Lead",
-      "videoSent": false,
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-13",
       "nextFollowUp": null,
       "notes": "Page opener sent 2026-12-13 via Michael Angel Page inbox (ManyChat lead, batch 33).",
-      "lastModified": "2026-12-13",
+      "lastModified": "2026-12-14",
       "dateAdded": "2026-12-13",
       "addedAt": "2026-12-13T21:24:12.998Z",
       "muse": {
         "createdAt": "2026-12-13T21:24:12.998Z",
         "idempotencyKey": "47d46058-630d-4ab6-bb9f-f7a6dfffeeb1",
         "createdBy": "muse",
-        "batchIdempotencyKey": "c3c1c85b-564b-4807-bb65-203205dcc995"
+        "batchIdempotencyKey": "c3c1c85b-564b-4807-bb65-203205dcc995",
+        "edits": [
+          {
+            "idempotencyKey": "muse-mxmcq152-kzpi1i-link-sent-2026-12-14",
+            "editedAt": "2026-12-15T03:03:36.478Z",
+            "fields": [
+              "videoSent"
+            ]
+          }
+        ]
       }
     },
     {
@@ -83787,5 +83796,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-14T21:38:43.394Z"
+  "lastUpdated": "2026-12-15T03:03:36.479Z"
 }
