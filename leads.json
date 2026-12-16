@@ -85916,7 +85916,103 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "93cfa992-7e24-46b3-9c73-a1e6b00ca622"
       }
+    },
+    {
+      "id": "muse-mxqm4hot-sedgjz",
+      "name": "Michael Izack",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-16 via Michael Angel Page inbox (ManyChat lead, batch 36).",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T20:58:28.876Z",
+      "muse": {
+        "createdAt": "2026-12-16T20:58:28.876Z",
+        "idempotencyKey": "aa1b3ed7-9825-4412-a8bd-3801b0e6fa66",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "043126bf-c5fb-4f49-9af8-c2e8cfb899ed"
+      }
+    },
+    {
+      "id": "muse-mxqm4hou-6l8r0s",
+      "name": "Jeffery Perry",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-16 via Michael Angel Page inbox (ManyChat lead, batch 36).",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T20:58:28.877Z",
+      "muse": {
+        "createdAt": "2026-12-16T20:58:28.877Z",
+        "idempotencyKey": "a4c47bf3-6453-4684-abe4-0c63e5c9a111",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "043126bf-c5fb-4f49-9af8-c2e8cfb899ed"
+      }
+    },
+    {
+      "id": "muse-mxqm4hou-1anft3",
+      "name": "Dave King",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-16 via Michael Angel Page inbox (ManyChat lead, batch 36).",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T20:58:28.878Z",
+      "muse": {
+        "createdAt": "2026-12-16T20:58:28.878Z",
+        "idempotencyKey": "41f6932d-aa0f-454e-8218-c7a1fdc64d6a",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "043126bf-c5fb-4f49-9af8-c2e8cfb899ed"
+      }
+    },
+    {
+      "id": "muse-mxqm4hov-et9ce2",
+      "name": "Martyn Collins",
+      "email": "avoncc1@yahoo.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-16 via Michael Angel Page inbox (ManyChat lead, batch 36).",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T20:58:28.878Z",
+      "muse": {
+        "createdAt": "2026-12-16T20:58:28.878Z",
+        "idempotencyKey": "5f913003-a4f6-48b2-9915-14b710dc32db",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "043126bf-c5fb-4f49-9af8-c2e8cfb899ed"
+      }
     }
   ],
-  "lastUpdated": "2026-12-16T20:45:08.214Z"
+  "lastUpdated": "2026-12-16T20:58:28.879Z"
 }
