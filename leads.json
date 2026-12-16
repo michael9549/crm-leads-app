@@ -85580,7 +85580,103 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "0dc203aa-13b8-4edd-a08b-ab134d2b0dd3"
       }
+    },
+    {
+      "id": "muse-mxqkr9k1-q06nqv",
+      "name": "Joe Mutya",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-16 via Michael Angel Page inbox (ManyChat lead, batch 36).",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T20:20:12.192Z",
+      "muse": {
+        "createdAt": "2026-12-16T20:20:12.192Z",
+        "idempotencyKey": "1d833fb3-6c72-4135-90b7-f88172c5a9ae",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "55fd7760-f0cd-4633-a282-027ba36f6fc6"
+      }
+    },
+    {
+      "id": "muse-mxqkr9k2-f21xw3",
+      "name": "Tirado Rafael Victor",
+      "email": "snaptool40@live.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-16 via Michael Angel Page inbox (ManyChat lead, batch 36).",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T20:20:12.194Z",
+      "muse": {
+        "createdAt": "2026-12-16T20:20:12.194Z",
+        "idempotencyKey": "2b3b0278-1272-4943-8d0c-714ce9c1466e",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "55fd7760-f0cd-4633-a282-027ba36f6fc6"
+      }
+    },
+    {
+      "id": "muse-mxqkr9k3-rcleui",
+      "name": "Byron Caronan",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-16 via Michael Angel Page inbox (ManyChat lead, batch 36).",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T20:20:12.195Z",
+      "muse": {
+        "createdAt": "2026-12-16T20:20:12.195Z",
+        "idempotencyKey": "173fa75a-a03e-4da9-a1a6-3dafac40d138",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "55fd7760-f0cd-4633-a282-027ba36f6fc6"
+      }
+    },
+    {
+      "id": "muse-mxqkr9k4-1v7ged",
+      "name": "Sagesse Pat",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-16 via Michael Angel Page inbox (ManyChat lead, batch 36).",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T20:20:12.196Z",
+      "muse": {
+        "createdAt": "2026-12-16T20:20:12.196Z",
+        "idempotencyKey": "a9b8f797-f5b5-459f-9a7d-95beb683d372",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "55fd7760-f0cd-4633-a282-027ba36f6fc6"
+      }
     }
   ],
-  "lastUpdated": "2026-12-16T20:07:22.651Z"
+  "lastUpdated": "2026-12-16T20:20:12.196Z"
 }
