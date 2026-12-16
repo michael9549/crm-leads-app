@@ -84027,14 +84027,14 @@
       "phone": "",
       "social": "facebook.com",
       "source": "Facebook Page",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-15",
       "nextFollowUp": null,
       "notes": "Page opener sent 2026-12-15 via Michael Angel Page inbox (ManyChat lead, batch 35).",
-      "lastModified": "2026-12-15",
+      "lastModified": "2026-12-16",
       "dateAdded": "2026-12-15",
       "addedAt": "2026-12-15T20:50:14.917Z",
       "muse": {
@@ -84048,6 +84048,13 @@
             "editedAt": "2026-12-15T22:10:28.014Z",
             "fields": [
               "videoSent"
+            ]
+          },
+          {
+            "idempotencyKey": "antoni-marinov-not-interested-2026-12-16",
+            "editedAt": "2026-12-16T18:48:12.016Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -85023,5 +85030,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-16T17:05:51.820Z"
+  "lastUpdated": "2026-12-16T18:48:12.017Z"
 }
