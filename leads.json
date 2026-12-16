@@ -86132,7 +86132,103 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "7989c640-844f-4e16-aaf9-7956193795af"
       }
+    },
+    {
+      "id": "muse-mxqmxfdg-7shqg9",
+      "name": "Des Gorosi",
+      "email": "gorosi123@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-16 via Michael Angel Page inbox (ManyChat lead, batch 36).",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T21:20:58.865Z",
+      "muse": {
+        "createdAt": "2026-12-16T21:20:58.865Z",
+        "idempotencyKey": "b7f11011-ed0c-43cb-b396-058956d3f6f0",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "ba5222b5-6d95-4771-a6a5-851db529e228"
+      }
+    },
+    {
+      "id": "muse-mxqmxfdj-c1h35z",
+      "name": "Greg Murata",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-16 via Michael Angel Page inbox (ManyChat lead, batch 36).",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T21:20:58.902Z",
+      "muse": {
+        "createdAt": "2026-12-16T21:20:58.902Z",
+        "idempotencyKey": "cbcb7b05-e73a-4328-a239-93a05371781d",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "ba5222b5-6d95-4771-a6a5-851db529e228"
+      }
+    },
+    {
+      "id": "muse-mxqmxfdk-x53ros",
+      "name": "Ken Fricke",
+      "email": "ken.fricke@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-16 via Michael Angel Page inbox (ManyChat lead, batch 36).",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T21:20:58.903Z",
+      "muse": {
+        "createdAt": "2026-12-16T21:20:58.903Z",
+        "idempotencyKey": "024b7f87-80cc-4ad0-8007-d8e2813bf9e2",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "ba5222b5-6d95-4771-a6a5-851db529e228"
+      }
+    },
+    {
+      "id": "muse-mxqmxfdk-cworx2",
+      "name": "Corwin Mcloud",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-16 via Michael Angel Page inbox (ManyChat lead, batch 36).",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T21:20:58.904Z",
+      "muse": {
+        "createdAt": "2026-12-16T21:20:58.904Z",
+        "idempotencyKey": "51dfa9e3-51b0-42bb-84dc-b05b16579e86",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "ba5222b5-6d95-4771-a6a5-851db529e228"
+      }
     }
   ],
-  "lastUpdated": "2026-12-16T21:09:48.023Z"
+  "lastUpdated": "2026-12-16T21:20:58.904Z"
 }
