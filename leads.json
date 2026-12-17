@@ -87206,7 +87206,127 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "1ec33db5-18f3-4bb7-b5c0-3470cb810942"
       }
+    },
+    {
+      "id": "muse-mxs1y44q-a2zym4",
+      "name": "Jared Zornes",
+      "email": "rainchedda13@ymail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-17",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-17 via Michael Angel Page inbox (ManyChat lead, batch 37).",
+      "lastModified": "2026-12-17",
+      "dateAdded": "2026-12-17",
+      "addedAt": "2026-12-17T21:09:11.402Z",
+      "muse": {
+        "createdAt": "2026-12-17T21:09:11.402Z",
+        "idempotencyKey": "a28db27f-af0a-4cfa-9162-4e715f857898",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "ee317be0-5320-4c12-a1e8-d0296415672a"
+      }
+    },
+    {
+      "id": "muse-mxs1y44s-rbnl0h",
+      "name": "Jacob Auman",
+      "email": "bluedank97@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-17",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-17 via Michael Angel Page inbox (ManyChat lead, batch 37).",
+      "lastModified": "2026-12-17",
+      "dateAdded": "2026-12-17",
+      "addedAt": "2026-12-17T21:09:11.404Z",
+      "muse": {
+        "createdAt": "2026-12-17T21:09:11.404Z",
+        "idempotencyKey": "77bc4ad2-58be-4c8a-9eba-95576323447d",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "ee317be0-5320-4c12-a1e8-d0296415672a"
+      }
+    },
+    {
+      "id": "muse-mxs1y44t-kwhgm0",
+      "name": "Ticketatm Jayasiri",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-17",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-17 via Michael Angel Page inbox (ManyChat lead, batch 37).",
+      "lastModified": "2026-12-17",
+      "dateAdded": "2026-12-17",
+      "addedAt": "2026-12-17T21:09:11.404Z",
+      "muse": {
+        "createdAt": "2026-12-17T21:09:11.404Z",
+        "idempotencyKey": "24d6a4c3-347f-469c-9789-fd6d58a717ce",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "ee317be0-5320-4c12-a1e8-d0296415672a"
+      }
+    },
+    {
+      "id": "muse-mxs1y44t-evmm84",
+      "name": "Peter Collin Lazarus",
+      "email": "lazarus.peter@yahoo.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-17",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-17 via Michael Angel Page inbox (ManyChat lead, batch 37).",
+      "lastModified": "2026-12-17",
+      "dateAdded": "2026-12-17",
+      "addedAt": "2026-12-17T21:09:11.405Z",
+      "muse": {
+        "createdAt": "2026-12-17T21:09:11.405Z",
+        "idempotencyKey": "b9f976ea-9e4f-4441-8299-1c5043c76c34",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "ee317be0-5320-4c12-a1e8-d0296415672a"
+      }
+    },
+    {
+      "id": "muse-mxs1y44u-ogcxwy",
+      "name": "Flavio Delabra",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-17",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-17 via Michael Angel Page inbox (ManyChat lead, batch 37).",
+      "lastModified": "2026-12-17",
+      "dateAdded": "2026-12-17",
+      "addedAt": "2026-12-17T21:09:11.406Z",
+      "muse": {
+        "createdAt": "2026-12-17T21:09:11.406Z",
+        "idempotencyKey": "01a6c6e6-868b-4631-bfe2-cfc108e109e9",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "ee317be0-5320-4c12-a1e8-d0296415672a"
+      }
     }
   ],
-  "lastUpdated": "2026-12-17T21:09:02.429Z"
+  "lastUpdated": "2026-12-17T21:09:11.406Z"
 }
