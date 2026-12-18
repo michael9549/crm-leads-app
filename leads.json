@@ -88295,7 +88295,127 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "7e97075f-87d8-43f0-ab0b-3bc5f9663680"
       }
+    },
+    {
+      "id": "muse-mxth0rzy-t5gd25",
+      "name": "Sallieu Jalloh",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-18",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-18 via Michael Angel Page inbox (ManyChat lead, batch 38).",
+      "lastModified": "2026-12-18",
+      "dateAdded": "2026-12-18",
+      "addedAt": "2026-12-18T20:58:56.062Z",
+      "muse": {
+        "createdAt": "2026-12-18T20:58:56.062Z",
+        "idempotencyKey": "cc3d5f1c-3738-46da-90f6-b0719ffc7620",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "63513cf1-4390-4049-8239-792ea81ba580"
+      }
+    },
+    {
+      "id": "muse-mxth0rzz-fcerii",
+      "name": "Lyall Johnson",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-18",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-18 via Michael Angel Page inbox (ManyChat lead, batch 38).",
+      "lastModified": "2026-12-18",
+      "dateAdded": "2026-12-18",
+      "addedAt": "2026-12-18T20:58:56.062Z",
+      "muse": {
+        "createdAt": "2026-12-18T20:58:56.062Z",
+        "idempotencyKey": "ef1598cc-3a4f-4885-bcca-76688510a913",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "63513cf1-4390-4049-8239-792ea81ba580"
+      }
+    },
+    {
+      "id": "muse-mxth0rzz-mp8qsf",
+      "name": "Wayne Borek",
+      "email": "cwborek71@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-18",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-18 via Michael Angel Page inbox (ManyChat lead, batch 38).",
+      "lastModified": "2026-12-18",
+      "dateAdded": "2026-12-18",
+      "addedAt": "2026-12-18T20:58:56.063Z",
+      "muse": {
+        "createdAt": "2026-12-18T20:58:56.063Z",
+        "idempotencyKey": "2124fd3c-dff2-4dba-a5d1-a161e87595ed",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "63513cf1-4390-4049-8239-792ea81ba580"
+      }
+    },
+    {
+      "id": "muse-mxth0s00-95q2cw",
+      "name": "Nicholas Nchomila",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-18",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-18 via Michael Angel Page inbox (ManyChat lead, batch 38).",
+      "lastModified": "2026-12-18",
+      "dateAdded": "2026-12-18",
+      "addedAt": "2026-12-18T20:58:56.063Z",
+      "muse": {
+        "createdAt": "2026-12-18T20:58:56.063Z",
+        "idempotencyKey": "3cf306eb-0afc-4141-958e-deeb51b9b475",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "63513cf1-4390-4049-8239-792ea81ba580"
+      }
+    },
+    {
+      "id": "muse-mxth0s00-fwai9t",
+      "name": "Trevar Lancerda Viegas",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-18",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-18 via Michael Angel Page inbox (ManyChat lead, batch 38).",
+      "lastModified": "2026-12-18",
+      "dateAdded": "2026-12-18",
+      "addedAt": "2026-12-18T20:58:56.064Z",
+      "muse": {
+        "createdAt": "2026-12-18T20:58:56.064Z",
+        "idempotencyKey": "26cabf77-79d2-46be-80ab-05858573ef60",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "63513cf1-4390-4049-8239-792ea81ba580"
+      }
     }
   ],
-  "lastUpdated": "2026-12-18T20:58:48.122Z"
+  "lastUpdated": "2026-12-18T20:58:56.064Z"
 }
