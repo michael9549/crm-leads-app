@@ -88673,7 +88673,31 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "8791e486-3684-4d50-838a-2a16d3439a5a"
       }
+    },
+    {
+      "id": "muse-mxum654j-0kcpl9",
+      "name": "Noel Gillanders",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": null,
+      "notes": "Webinar link sent 2026-12-19 via Michael Angel Page inbox. Added to the CRM at link send; not a ManyChat batch lead.",
+      "lastModified": "2026-12-19",
+      "dateAdded": "2026-12-19",
+      "addedAt": "2026-12-19T16:10:50.577Z",
+      "muse": {
+        "createdAt": "2026-12-19T16:10:50.577Z",
+        "idempotencyKey": "9a04abb0-d9b1-4756-8652-d73a3ad1c5b1",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "096435d4-171d-480d-8688-a691806868ae"
+      }
     }
   ],
-  "lastUpdated": "2026-12-19T00:19:05.717Z"
+  "lastUpdated": "2026-12-19T16:10:50.612Z"
 }
