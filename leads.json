@@ -89906,7 +89906,31 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "f960cfb7-d85f-40d9-8911-ae0a73d7b046"
       }
+    },
+    {
+      "id": "muse-mxw3q97v-o3gxyu",
+      "name": "Sergiy Tashmatov",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-20",
+      "nextFollowUp": null,
+      "notes": "Webinar link sent 2026-12-20 via Michael Angel Page inbox. Added to the CRM at link send; not a ManyChat batch lead.",
+      "lastModified": "2026-12-20",
+      "dateAdded": "2026-12-20",
+      "addedAt": "2026-12-20T17:10:08.650Z",
+      "muse": {
+        "createdAt": "2026-12-20T17:10:08.650Z",
+        "idempotencyKey": "cbbdf7c1-7cd5-4f03-a942-e0b79310ac06",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "c1d66cc1-c4e7-4134-bb9f-52db62bcdaf9"
+      }
     }
   ],
-  "lastUpdated": "2026-12-19T23:08:41.238Z"
+  "lastUpdated": "2026-12-20T17:10:08.684Z"
 }
