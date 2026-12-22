@@ -92438,7 +92438,127 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "5d706a8a-0c6f-499a-ae23-e134a2cd45f7"
       }
+    },
+    {
+      "id": "muse-mxz6m19l-009wrz",
+      "name": "Darryl Hill",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-22",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-22 via Michael Angel Page inbox (ManyChat lead, batch 42).",
+      "lastModified": "2026-12-22",
+      "dateAdded": "2026-12-22",
+      "addedAt": "2026-12-22T20:54:09.085Z",
+      "muse": {
+        "createdAt": "2026-12-22T20:54:09.085Z",
+        "idempotencyKey": "6be5f8ff-82df-47bb-a981-afeecca5dc17",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "39904b92-341b-4472-b1f1-6d899cd9d6ba"
+      }
+    },
+    {
+      "id": "muse-mxz6m19n-razg0f",
+      "name": "Chiquita McIntyre",
+      "email": "mzquita0319@yahoo.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-22",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-22 via Michael Angel Page inbox (ManyChat lead, batch 42).",
+      "lastModified": "2026-12-22",
+      "dateAdded": "2026-12-22",
+      "addedAt": "2026-12-22T20:54:09.131Z",
+      "muse": {
+        "createdAt": "2026-12-22T20:54:09.131Z",
+        "idempotencyKey": "740f95e6-a79d-4686-bfcf-8307eab33ea3",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "39904b92-341b-4472-b1f1-6d899cd9d6ba"
+      }
+    },
+    {
+      "id": "muse-mxz6m19p-x6vguf",
+      "name": "Selwyn Campbell",
+      "email": "selwyncampbell1971@outlook.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-22",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-22 via Michael Angel Page inbox (ManyChat lead, batch 42).",
+      "lastModified": "2026-12-22",
+      "dateAdded": "2026-12-22",
+      "addedAt": "2026-12-22T20:54:09.133Z",
+      "muse": {
+        "createdAt": "2026-12-22T20:54:09.133Z",
+        "idempotencyKey": "1b39fd72-21f5-413d-9917-ba3fa6bea46e",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "39904b92-341b-4472-b1f1-6d899cd9d6ba"
+      }
+    },
+    {
+      "id": "muse-mxz6m19u-10z1wz",
+      "name": "Jason Maillard",
+      "email": "jaysfishing@hotmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-22",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-22 via Michael Angel Page inbox (ManyChat lead, batch 42).",
+      "lastModified": "2026-12-22",
+      "dateAdded": "2026-12-22",
+      "addedAt": "2026-12-22T20:54:09.138Z",
+      "muse": {
+        "createdAt": "2026-12-22T20:54:09.138Z",
+        "idempotencyKey": "aac42f80-cc3c-42bd-9b7c-85f90a22e6de",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "39904b92-341b-4472-b1f1-6d899cd9d6ba"
+      }
+    },
+    {
+      "id": "muse-mxz6m19v-opyhsb",
+      "name": "Mark Perrin",
+      "email": "revegrand.mjme@gmail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-22",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-22 via Michael Angel Page inbox (ManyChat lead, batch 42).",
+      "lastModified": "2026-12-22",
+      "dateAdded": "2026-12-22",
+      "addedAt": "2026-12-22T20:54:09.139Z",
+      "muse": {
+        "createdAt": "2026-12-22T20:54:09.139Z",
+        "idempotencyKey": "025a628f-d283-493d-8af7-20f99195c209",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "39904b92-341b-4472-b1f1-6d899cd9d6ba"
+      }
     }
   ],
-  "lastUpdated": "2026-12-22T15:41:12.935Z"
+  "lastUpdated": "2026-12-22T20:54:09.140Z"
 }
