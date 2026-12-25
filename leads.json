@@ -97370,7 +97370,7 @@
       "social": "facebook.com",
       "source": "Facebook Page",
       "status": "New Lead",
-      "videoSent": false,
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-25",
@@ -97383,7 +97383,16 @@
         "createdAt": "2026-12-25T21:01:32.373Z",
         "idempotencyKey": "b858ddb8-b206-493d-92fd-225a246debf5",
         "createdBy": "muse",
-        "batchIdempotencyKey": "5ea7998e-d1ae-4d5e-af62-c4e64a37527e"
+        "batchIdempotencyKey": "5ea7998e-d1ae-4d5e-af62-c4e64a37527e",
+        "edits": [
+          {
+            "idempotencyKey": "muse-my3h739x-y6vb3u-link-sent-2026-12-25",
+            "editedAt": "2026-12-25T22:16:29.778Z",
+            "fields": [
+              "videoSent"
+            ]
+          }
+        ]
       }
     },
     {
@@ -97492,5 +97501,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-25T22:16:16.839Z"
+  "lastUpdated": "2026-12-25T22:16:29.778Z"
 }
