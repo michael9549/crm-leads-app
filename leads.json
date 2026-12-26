@@ -97808,7 +97808,103 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "bb292d08-9405-4455-9ffa-67174c77ae1f"
       }
+    },
+    {
+      "id": "muse-my4ukdac-ugh3m8",
+      "name": "Clarence Walker",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-26",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-26 via Michael Angel Page inbox (ManyChat lead, batch 46).",
+      "lastModified": "2026-12-26",
+      "dateAdded": "2026-12-26",
+      "addedAt": "2026-12-26T20:03:33.059Z",
+      "muse": {
+        "createdAt": "2026-12-26T20:03:33.059Z",
+        "idempotencyKey": "259caa55-fe27-42ba-9392-cac21a69b14d",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "f43f779d-6a1c-42f7-bc9c-eb99764d233a"
+      }
+    },
+    {
+      "id": "muse-my4ukdac-guwgso",
+      "name": "Greg Glass",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-26",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-26 via Michael Angel Page inbox (ManyChat lead, batch 46).",
+      "lastModified": "2026-12-26",
+      "dateAdded": "2026-12-26",
+      "addedAt": "2026-12-26T20:03:33.060Z",
+      "muse": {
+        "createdAt": "2026-12-26T20:03:33.060Z",
+        "idempotencyKey": "9a45f810-21b1-4c9d-a7c8-2f0ec3b3612c",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "f43f779d-6a1c-42f7-bc9c-eb99764d233a"
+      }
+    },
+    {
+      "id": "muse-my4ukdad-32lnrj",
+      "name": "Pascal Spekken",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-26",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-26 via Michael Angel Page inbox (ManyChat lead, batch 46).",
+      "lastModified": "2026-12-26",
+      "dateAdded": "2026-12-26",
+      "addedAt": "2026-12-26T20:03:33.061Z",
+      "muse": {
+        "createdAt": "2026-12-26T20:03:33.061Z",
+        "idempotencyKey": "ee100b40-0d5e-4113-9cb7-3d55cff4fdb2",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "f43f779d-6a1c-42f7-bc9c-eb99764d233a"
+      }
+    },
+    {
+      "id": "muse-my4ukdae-hiwp73",
+      "name": "Sean Hyland",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-26",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-26 via Michael Angel Page inbox (ManyChat lead, batch 46).",
+      "lastModified": "2026-12-26",
+      "dateAdded": "2026-12-26",
+      "addedAt": "2026-12-26T20:03:33.062Z",
+      "muse": {
+        "createdAt": "2026-12-26T20:03:33.062Z",
+        "idempotencyKey": "b7210a4f-7419-4bf4-9eb7-34c23dc39f35",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "f43f779d-6a1c-42f7-bc9c-eb99764d233a"
+      }
     }
   ],
-  "lastUpdated": "2026-12-26T19:54:10.141Z"
+  "lastUpdated": "2026-12-26T20:03:33.062Z"
 }
