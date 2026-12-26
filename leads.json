@@ -97736,7 +97736,79 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "e6cb5d81-c2ec-4c56-ba95-8e415f211fda"
       }
+    },
+    {
+      "id": "muse-my4u8axm-mj6jg5",
+      "name": "Lyn Shepherd",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-26",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-26 via Michael Angel Page inbox (ManyChat lead, batch 46).",
+      "lastModified": "2026-12-26",
+      "dateAdded": "2026-12-26",
+      "addedAt": "2026-12-26T19:54:10.138Z",
+      "muse": {
+        "createdAt": "2026-12-26T19:54:10.138Z",
+        "idempotencyKey": "cc57681e-8fc8-42f4-996a-58d719f585ee",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "bb292d08-9405-4455-9ffa-67174c77ae1f"
+      }
+    },
+    {
+      "id": "muse-my4u8axn-goepje",
+      "name": "Nan Khamvongsa",
+      "email": "nankham@gmx.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-26",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-26 via Michael Angel Page inbox (ManyChat lead, batch 46).",
+      "lastModified": "2026-12-26",
+      "dateAdded": "2026-12-26",
+      "addedAt": "2026-12-26T19:54:10.139Z",
+      "muse": {
+        "createdAt": "2026-12-26T19:54:10.139Z",
+        "idempotencyKey": "d33c4fd7-04e1-44ef-9c47-f7f69e048059",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "bb292d08-9405-4455-9ffa-67174c77ae1f"
+      }
+    },
+    {
+      "id": "muse-my4u8axp-7roac0",
+      "name": "Isatu Kamara",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-26",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-26 via Michael Angel Page inbox (ManyChat lead, batch 46).",
+      "lastModified": "2026-12-26",
+      "dateAdded": "2026-12-26",
+      "addedAt": "2026-12-26T19:54:10.140Z",
+      "muse": {
+        "createdAt": "2026-12-26T19:54:10.140Z",
+        "idempotencyKey": "f8057f12-ac91-4ad3-9afb-645600966748",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "bb292d08-9405-4455-9ffa-67174c77ae1f"
+      }
     }
   ],
-  "lastUpdated": "2026-12-26T19:43:04.915Z"
+  "lastUpdated": "2026-12-26T19:54:10.141Z"
 }
