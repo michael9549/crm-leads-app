@@ -98744,7 +98744,31 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "b9b75d41-5d02-4c76-a0bc-f688acccf7af"
       }
+    },
+    {
+      "id": "muse-my4y2ahb-5bxu3g",
+      "name": "Jan Rodak",
+      "email": "janrodak.jr@googlemail.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-26",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-26 via Michael Angel Page inbox (ManyChat lead, batch 46).",
+      "lastModified": "2026-12-26",
+      "dateAdded": "2026-12-26",
+      "addedAt": "2026-12-26T21:41:28.079Z",
+      "muse": {
+        "createdAt": "2026-12-26T21:41:28.079Z",
+        "idempotencyKey": "b6a8c7b5-b066-4dda-b442-82c306f422f7",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "084f777c-d4d9-4fe1-af11-8451af39805e"
+      }
     }
   ],
-  "lastUpdated": "2026-12-26T21:31:59.089Z"
+  "lastUpdated": "2026-12-26T21:41:28.080Z"
 }
