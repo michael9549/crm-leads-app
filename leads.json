@@ -97535,7 +97535,31 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "5ea7998e-d1ae-4d5e-af62-c4e64a37527e"
       }
+    },
+    {
+      "id": "muse-my4hyx1y-mm1gky",
+      "name": "Beth Richner",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-26",
+      "nextFollowUp": null,
+      "notes": "Webinar link sent 2026-12-26 via Michael Angel Page inbox. Added to the CRM at link send; not a ManyChat batch lead.",
+      "lastModified": "2026-12-26",
+      "dateAdded": "2026-12-26",
+      "addedAt": "2026-12-26T14:10:56.824Z",
+      "muse": {
+        "createdAt": "2026-12-26T14:10:56.824Z",
+        "idempotencyKey": "47f9a490-228c-4418-b85b-30c3d2e9c06d",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "57d17775-845f-4a2b-9eb0-455d48176c31"
+      }
     }
   ],
-  "lastUpdated": "2026-12-26T10:09:36.284Z"
+  "lastUpdated": "2026-12-26T14:10:56.855Z"
 }
