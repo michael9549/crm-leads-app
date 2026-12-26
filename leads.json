@@ -97568,7 +97568,103 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "57d17775-845f-4a2b-9eb0-455d48176c31"
       }
+    },
+    {
+      "id": "muse-my4teoca-xibufu",
+      "name": "Lee Gaskins Jr",
+      "email": "leegaskins84@yahoo.com",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-26",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-26 via Michael Angel Page inbox (ManyChat lead, batch 46).",
+      "lastModified": "2026-12-26",
+      "dateAdded": "2026-12-26",
+      "addedAt": "2026-12-26T19:31:07.789Z",
+      "muse": {
+        "createdAt": "2026-12-26T19:31:07.789Z",
+        "idempotencyKey": "fdcf6080-6f17-4fc0-876f-141854b02f28",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "6ea560df-483f-4ac3-a065-d1f9a522cbd5"
+      }
+    },
+    {
+      "id": "muse-my4teocc-y63q4j",
+      "name": "David King Miller",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-26",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-26 via Michael Angel Page inbox (ManyChat lead, batch 46).",
+      "lastModified": "2026-12-26",
+      "dateAdded": "2026-12-26",
+      "addedAt": "2026-12-26T19:31:07.836Z",
+      "muse": {
+        "createdAt": "2026-12-26T19:31:07.836Z",
+        "idempotencyKey": "4f104f3d-3d77-4bc8-88e7-c0d62328fb20",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "6ea560df-483f-4ac3-a065-d1f9a522cbd5"
+      }
+    },
+    {
+      "id": "muse-my4teocd-5ez4mi",
+      "name": "Vally Matei",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-26",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-26 via Michael Angel Page inbox (ManyChat lead, batch 46).",
+      "lastModified": "2026-12-26",
+      "dateAdded": "2026-12-26",
+      "addedAt": "2026-12-26T19:31:07.837Z",
+      "muse": {
+        "createdAt": "2026-12-26T19:31:07.837Z",
+        "idempotencyKey": "f76603ec-68b5-495f-8c0b-8f0cb23cd365",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "6ea560df-483f-4ac3-a065-d1f9a522cbd5"
+      }
+    },
+    {
+      "id": "muse-my4teocd-w0yy1i",
+      "name": "James Sam",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-26",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-26 via Michael Angel Page inbox (ManyChat lead, batch 46).",
+      "lastModified": "2026-12-26",
+      "dateAdded": "2026-12-26",
+      "addedAt": "2026-12-26T19:31:07.837Z",
+      "muse": {
+        "createdAt": "2026-12-26T19:31:07.837Z",
+        "idempotencyKey": "9d7b464b-81dc-41d4-b4a5-b256cdfca060",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "6ea560df-483f-4ac3-a065-d1f9a522cbd5"
+      }
     }
   ],
-  "lastUpdated": "2026-12-26T17:09:04.979Z"
+  "lastUpdated": "2026-12-26T19:31:07.838Z"
 }
