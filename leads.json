@@ -98519,20 +98519,29 @@
       "social": "facebook.com",
       "source": "Facebook Page",
       "status": "New Lead",
-      "videoSent": false,
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-26",
       "nextFollowUp": null,
       "notes": "Page opener sent 2026-12-26 via Michael Angel Page inbox (ManyChat lead, batch 46).",
-      "lastModified": "2026-12-26",
+      "lastModified": "2026-12-27",
       "dateAdded": "2026-12-26",
       "addedAt": "2026-12-26T21:04:51.578Z",
       "muse": {
         "createdAt": "2026-12-26T21:04:51.578Z",
         "idempotencyKey": "df1f5205-dabb-488b-91b1-298597115972",
         "createdBy": "muse",
-        "batchIdempotencyKey": "7ff90356-8c4e-42f3-87af-f65a413ff069"
+        "batchIdempotencyKey": "7ff90356-8c4e-42f3-87af-f65a413ff069",
+        "edits": [
+          {
+            "idempotencyKey": "muse-my4wr7ne-lrz16e-link-sent-2026-12-27",
+            "editedAt": "2026-12-27T20:41:30.973Z",
+            "fields": [
+              "videoSent"
+            ]
+          }
+        ]
       }
     },
     {
@@ -99097,5 +99106,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-27T20:14:21.968Z"
+  "lastUpdated": "2026-12-27T20:41:30.973Z"
 }
