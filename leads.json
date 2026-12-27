@@ -98879,7 +98879,55 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "084f777c-d4d9-4fe1-af11-8451af39805e"
       }
+    },
+    {
+      "id": "muse-my68fn6i-up9237",
+      "name": "Patrick Hamrén",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-27",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-27 via Michael Angel Page inbox (ManyChat lead, batch 47).",
+      "lastModified": "2026-12-27",
+      "dateAdded": "2026-12-27",
+      "addedAt": "2026-12-27T19:19:33.359Z",
+      "muse": {
+        "createdAt": "2026-12-27T19:19:33.359Z",
+        "idempotencyKey": "71a6fbfd-1ef0-49df-aa73-59a239accd5c",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "23d05dcf-0913-4f9f-b27f-6724669501fc"
+      }
+    },
+    {
+      "id": "muse-my68fn6k-hxbyfp",
+      "name": "Ini Udoh",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-27",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-27 via Michael Angel Page inbox (ManyChat lead, batch 47).",
+      "lastModified": "2026-12-27",
+      "dateAdded": "2026-12-27",
+      "addedAt": "2026-12-27T19:19:33.404Z",
+      "muse": {
+        "createdAt": "2026-12-27T19:19:33.404Z",
+        "idempotencyKey": "002a14e3-d7ad-46f0-bb0c-99628803c6ff",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "23d05dcf-0913-4f9f-b27f-6724669501fc"
+      }
     }
   ],
-  "lastUpdated": "2026-12-27T19:09:55.595Z"
+  "lastUpdated": "2026-12-27T19:19:33.404Z"
 }
