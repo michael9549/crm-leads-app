@@ -98296,21 +98296,33 @@
       "phone": "",
       "social": "facebook.com",
       "source": "Facebook Page",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
-      "lastContact": "2026-12-26",
+      "lastContact": "2026-12-27",
       "nextFollowUp": null,
-      "notes": "Page opener sent 2026-12-26 via Michael Angel Page inbox (ManyChat lead, batch 46).",
-      "lastModified": "2026-12-26",
+      "notes": "Page opener sent 2026-12-26 via Michael Angel Page inbox (ManyChat lead, batch 46). Dec 27 2026: replied financial problems to Page opener, sympathy close sent, closed out off everything.",
+      "lastModified": "2026-12-27",
       "dateAdded": "2026-12-26",
       "addedAt": "2026-12-26T20:38:15.500Z",
       "muse": {
         "createdAt": "2026-12-26T20:38:15.500Z",
         "idempotencyKey": "714cb57d-04ef-4f23-b292-140136f92ee4",
         "createdBy": "muse",
-        "batchIdempotencyKey": "89c5f944-8804-4f5b-b461-f96b78cf5d73"
+        "batchIdempotencyKey": "89c5f944-8804-4f5b-b461-f96b78cf5d73",
+        "edits": [
+          {
+            "idempotencyKey": "60e7c6d2-677b-4916-87b2-4c7717ccb5b1",
+            "editedAt": "2026-12-27T11:13:22.343Z",
+            "fields": [
+              "status",
+              "nextFollowUp",
+              "lastContact",
+              "notes"
+            ]
+          }
+        ]
       }
     },
     {
@@ -98860,5 +98872,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-27T10:04:45.078Z"
+  "lastUpdated": "2026-12-27T11:13:22.343Z"
 }
