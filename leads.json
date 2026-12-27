@@ -98999,7 +98999,55 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "51152040-f27d-4adb-8ca9-0e84e8f7b5ce"
       }
+    },
+    {
+      "id": "muse-my69igs5-rvm61x",
+      "name": "Ifeatu Umerah",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-27",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-27 via Michael Angel Page inbox (ManyChat lead, batch 47).",
+      "lastModified": "2026-12-27",
+      "dateAdded": "2026-12-27",
+      "addedAt": "2026-12-27T19:49:44.693Z",
+      "muse": {
+        "createdAt": "2026-12-27T19:49:44.693Z",
+        "idempotencyKey": "0ac145fe-5a96-4ea9-8f53-16274d6c89bb",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "c353167a-ac4c-4cea-a785-922a8cfe8b2c"
+      }
+    },
+    {
+      "id": "muse-my69igs6-s1dn58",
+      "name": "Maggno Linares",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-27",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-27 via Michael Angel Page inbox (ManyChat lead, batch 47).",
+      "lastModified": "2026-12-27",
+      "dateAdded": "2026-12-27",
+      "addedAt": "2026-12-27T19:49:44.694Z",
+      "muse": {
+        "createdAt": "2026-12-27T19:49:44.694Z",
+        "idempotencyKey": "47da6bd8-e817-47ae-a25c-34e873cdc2bf",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "c353167a-ac4c-4cea-a785-922a8cfe8b2c"
+      }
     }
   ],
-  "lastUpdated": "2026-12-27T19:32:23.003Z"
+  "lastUpdated": "2026-12-27T19:49:44.694Z"
 }
