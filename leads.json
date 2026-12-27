@@ -99047,7 +99047,55 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "c353167a-ac4c-4cea-a785-922a8cfe8b2c"
       }
+    },
+    {
+      "id": "muse-my6ae4nj-xnl602",
+      "name": "Matthew Ring",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-27",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-27 via Michael Angel Page inbox (ManyChat lead, batch 47).",
+      "lastModified": "2026-12-27",
+      "dateAdded": "2026-12-27",
+      "addedAt": "2026-12-27T20:14:21.966Z",
+      "muse": {
+        "createdAt": "2026-12-27T20:14:21.966Z",
+        "idempotencyKey": "b21feff2-a6a7-4672-b3b8-2d3388a51d59",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "7b033e3e-e120-4beb-9f8b-534c09fffa79"
+      }
+    },
+    {
+      "id": "muse-my6ae4nk-wur5ih",
+      "name": "K'kiss Doyok",
+      "email": "",
+      "phone": "",
+      "social": "facebook.com",
+      "source": "Facebook Page",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-27",
+      "nextFollowUp": null,
+      "notes": "Page opener sent 2026-12-27 via Michael Angel Page inbox (ManyChat lead, batch 47).",
+      "lastModified": "2026-12-27",
+      "dateAdded": "2026-12-27",
+      "addedAt": "2026-12-27T20:14:21.968Z",
+      "muse": {
+        "createdAt": "2026-12-27T20:14:21.968Z",
+        "idempotencyKey": "52436048-a6d3-45f0-9f11-a88c2174e6bf",
+        "createdBy": "muse",
+        "batchIdempotencyKey": "7b033e3e-e120-4beb-9f8b-534c09fffa79"
+      }
     }
   ],
-  "lastUpdated": "2026-12-27T19:49:44.694Z"
+  "lastUpdated": "2026-12-27T20:14:21.968Z"
 }
