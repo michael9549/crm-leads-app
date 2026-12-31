@@ -18782,10 +18782,12 @@
       "name": "Jim Kulp",
       "social": "https://facebook.com/jim.kulp.58",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T18:47:07.467Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "myc0djwcx16q0tchl4i",
+      "convertedAt": "2026-12-31T20:20:36.010Z"
     },
     {
       "id": "prospect-mua64gcr-9wyndk",
@@ -39086,10 +39088,12 @@
       "name": "Tim Veresh",
       "social": "https://facebook.com/timothy.veresh",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T18:47:07.481Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "myc0djwcj2rx601fpk",
+      "convertedAt": "2026-12-31T20:20:36.009Z"
     },
     {
       "id": "prospect-mua64gd5-9ttt6p",
@@ -41948,5 +41952,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-11-13T17:39:30.103Z"
+  "lastUpdated": "2026-12-31T20:20:36.010Z"
 }
