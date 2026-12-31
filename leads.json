@@ -99176,7 +99176,49 @@
         "createdBy": "muse",
         "batchIdempotencyKey": "7b033e3e-e120-4beb-9f8b-534c09fffa79"
       }
+    },
+    {
+      "id": "myc0djwcj2rx601fpk",
+      "name": "Tim Veresh",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/timothy.veresh",
+      "source": "JIFU",
+      "status": "Customer",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-31",
+      "nextFollowUp": null,
+      "notes": "Already a JIFU member; has known Michael about 12 years.",
+      "lastModified": "2026-12-31",
+      "customerSince": "2026-12-31",
+      "dateAdded": "2026-12-31",
+      "addedAt": "2026-12-31T20:20:36.009Z",
+      "prospectSourceId": "prospect-mua64gd5-qa375a",
+      "prospectUploadedAt": "2026-09-20T18:47:07.481Z"
+    },
+    {
+      "id": "myc0djwcx16q0tchl4i",
+      "name": "Jim Kulp",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/jim.kulp.58",
+      "source": "JIFU",
+      "status": "Customer",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-31",
+      "nextFollowUp": null,
+      "notes": "Already a JIFU member; confirmed on Messenger Dec 31, 2026.",
+      "lastModified": "2026-12-31",
+      "customerSince": "2026-12-31",
+      "dateAdded": "2026-12-31",
+      "addedAt": "2026-12-31T20:20:36.010Z",
+      "prospectSourceId": "prospect-mua64gcr-264bic",
+      "prospectUploadedAt": "2026-09-20T18:47:07.467Z"
     }
   ],
-  "lastUpdated": "2026-12-30T09:02:54.706Z"
+  "lastUpdated": "2026-12-31T20:20:36.010Z"
 }
