@@ -90101,7 +90101,7 @@
       "lastContact": "2026-12-20",
       "nextFollowUp": null,
       "notes": "Page opener sent 2026-12-20 via Michael Angel Page inbox (ManyChat lead, batch 40).",
-      "lastModified": "2026-12-20",
+      "lastModified": "2026-12-31",
       "dateAdded": "2026-12-20",
       "addedAt": "2026-12-20T21:03:43.762Z",
       "muse": {
@@ -90113,6 +90113,13 @@
           {
             "idempotencyKey": "muse-mxwc2nbm-nnsky0-link-sent-2026-12-20",
             "editedAt": "2026-12-21T01:03:50.345Z",
+            "fields": [
+              "videoSent"
+            ]
+          },
+          {
+            "idempotencyKey": "muse-mxwc2nbm-nnsky0-link-sent-2026-12-31",
+            "editedAt": "2026-12-31T22:02:21.322Z",
             "fields": [
               "videoSent"
             ]
@@ -99220,5 +99227,5 @@
       "prospectUploadedAt": "2026-09-20T18:47:07.467Z"
     }
   ],
-  "lastUpdated": "2026-12-31T20:20:36.010Z"
+  "lastUpdated": "2026-12-31T22:02:21.322Z"
 }
