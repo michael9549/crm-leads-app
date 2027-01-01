@@ -93050,14 +93050,14 @@
       "phone": "",
       "social": "facebook.com",
       "source": "Facebook Page",
-      "status": "New Lead",
+      "status": "Customer",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-22",
       "nextFollowUp": null,
       "notes": "Page opener sent 2026-12-22 via Michael Angel Page inbox (ManyChat lead, batch 42).",
-      "lastModified": "2026-12-23",
+      "lastModified": "2027-01-01",
       "dateAdded": "2026-12-22",
       "addedAt": "2026-12-22T20:54:43.115Z",
       "muse": {
@@ -93071,6 +93071,13 @@
             "editedAt": "2026-12-23T15:04:23.939Z",
             "fields": [
               "videoSent"
+            ]
+          },
+          {
+            "idempotencyKey": "metzos-customer-2027-01-01",
+            "editedAt": "2027-01-01T22:08:36.421Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -99254,5 +99261,5 @@
       "prospectUploadedAt": "2026-09-20T18:47:07.467Z"
     }
   ],
-  "lastUpdated": "2027-01-01T01:08:04.852Z"
+  "lastUpdated": "2027-01-01T22:08:36.422Z"
 }
